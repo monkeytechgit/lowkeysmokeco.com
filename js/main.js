@@ -83,14 +83,17 @@
     var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 30); };
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
     var toggle = $('#navToggle'), links = $('#navLinks');
-    toggle.addEventListener('click', function () {
-      var open = links.classList.toggle('is-open');
+    var setMenu = function (open) {
+      links.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       document.body.classList.toggle('is-locked', open);
-    });
-    $$('a', links).forEach(function (a) { a.addEventListener('click', function () {
-      links.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); document.body.classList.remove('is-locked');
-    }); });
+    };
+    toggle.addEventListener('click', function () { setMenu(!links.classList.contains('is-open')); });
+    $$('a', links).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    var desktopMq = window.matchMedia('(min-width: 901px)');
+    var onMq = function (e) { if (e.matches) setMenu(false); };
+    if (desktopMq.addEventListener) desktopMq.addEventListener('change', onMq); else desktopMq.addListener(onMq);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && links.classList.contains('is-open')) toggle.click(); });
   }
 
