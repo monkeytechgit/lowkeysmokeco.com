@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://lowkeysmokeco.com/sitemap.xml
+Sitemap: https://lowkeysmokeco.com/sitemap-blog.xml

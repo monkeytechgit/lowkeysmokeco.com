@@ -31,3 +31,13 @@ Static site (HTML + CSS + vanilla JS). Upload the folder as-is to any host (Netl
 - Hero: `CONFIG` at the top of `js/hero3d.js` (neon color, extrusion depth, minimum brightness).
 - Smoke density per section: `data-density`, `data-center`, `data-glow` on `<canvas class="smoke">`.
 - Logo geometry: `js/logo-shapes.js` (traced from the official logo).
+
+## Blog
+- Articles live in `blog-src/posts/*.md` (front matter + Markdown). The `date:` field controls publishing: posts dated in the future are **not** built.
+- Build: `python3 blog-src/build.py` → writes `blog/`, `assets/blog/`, `blog/feed.xml`, `sitemap-blog.xml` and the "From the blog" block on `index.html`.
+- **Publishing schedule:** 30 articles live on 2026-12-06, then one every Mon/Wed/Fri until 2027-03-31. Re-run the build (and upload) on those days — or set up a scheduled build on your host.
+- Preview everything (do **not** upload): `python3 blog-src/build.py --all`, then run the normal build again before uploading.
+- Images: free-license photos from Wikimedia Commons, credited under each article; choices are cached in `blog-src/images.json`. To change one, add `image_file: File:Exact name.jpg` to the post and rebuild.
+- Links between articles to posts that are not yet published render as plain text automatically.
+- Front matter keys: `title, description, category (news|vapes|glass|rolling|accessories|guides), date, image_query, image_fallback, image_file, image_alt, keywords, ask, takeaways, faq (Q | A), sources (Label | URL)`.
+- In Google Search Console, submit both `sitemap.xml` and `sitemap-blog.xml`.

@@ -192,6 +192,11 @@
   var form = $('#contactForm');
   if (form) {
     var status = $('#formStatus');
+    try { // prefill from blog CTA links: contact.html?ask=...
+      var ask = new URLSearchParams(location.search).get('ask');
+      var msg = form.querySelector('textarea[name="message"]');
+      if (ask && msg && !msg.value) msg.value = ask.slice(0, 300) + '\n\n';
+    } catch (e) {}
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.checkValidity()) { status.textContent = '// Please complete the required fields.'; form.reportValidity && form.reportValidity(); return; }

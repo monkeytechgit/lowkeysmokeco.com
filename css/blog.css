@@ -1,0 +1,83 @@
+/* LowKey Smoke Co. — blog (extends styles.css; flat, black & gold) */
+.post-title { font-size: clamp(32px, 5.4vw, 76px) !important; line-height: .96 !important; max-width: 18ch; }
+.post-hero .phero__lead { max-width: 62ch; }
+.post-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--muted); margin-top: 22px; }
+.post-meta span::before { content: "/"; color: var(--gold); margin-right: 22px; }
+
+.post-wrap { padding-top: clamp(48px, 6vw, 80px); }
+.post-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(32px, 5vw, 80px); align-items: start; }
+.post-body { max-width: 760px; font-size: 18px; line-height: 1.75; color: var(--text); }
+.post-body > * + * { margin-top: 1.1em; }
+.post-body h2 { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; color: var(--white); font-size: clamp(26px, 3vw, 38px); line-height: 1.05; margin-top: 2em; letter-spacing: -.005em; }
+.post-body h3 { font-family: var(--f-display); font-weight: 600; color: var(--gold); font-size: 22px; margin-top: 1.6em; }
+.post-body a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.post-body a:hover { color: var(--neon); }
+.post-body strong { color: var(--white); font-weight: 500; }
+.post-body ul, .post-body ol { padding-left: 1.3em; }
+.post-body li + li { margin-top: .45em; }
+.post-body li::marker { color: var(--gold); }
+.post-callout { border-left: 2px solid var(--gold); padding: 6px 0 6px 22px; color: var(--white); font-size: 19px; }
+.post-takeaways { border: 1px solid var(--line); padding: 22px 26px; background: rgba(212,175,55,.04); }
+.post-takeaways .mono, .post-toc .mono, .post-side__box .mono, .post-cta-inline .mono { color: var(--gold); margin-bottom: 10px; }
+.post-takeaways ul { margin-top: 6px; }
+.post-table { overflow-x: auto; }
+.post-table table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.post-table th, .post-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.post-table th { font-family: var(--f-mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.post-cta-inline { border: 1px solid var(--gold); padding: 26px; margin-block: 2em !important; }
+.post-cta-inline__text { color: var(--white); }
+.post-cta-inline .ctas { margin-top: 18px; }
+.post-faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.post-faq summary { cursor: pointer; color: var(--white); font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.post-faq summary::after { content: "+"; color: var(--gold); font-family: var(--f-mono); }
+.post-faq details[open] summary::after { content: "–"; }
+.post-faq details p { margin-top: 10px; color: var(--soft); }
+.post-sources { border-top: 1px solid var(--line); padding-top: 24px; font-size: 15px; color: var(--soft); }
+.post-sources h2 { font-size: 12px !important; color: var(--gold) !important; margin-top: 0 !important; }
+.post-sources ol { margin: 12px 0; }
+.post-credit { font-size: 11px; color: var(--muted); letter-spacing: .06em; text-transform: none; }
+.post-credit a { color: var(--soft); }
+.post-disclaimer { font-size: 14px; color: var(--muted); }
+
+.post-side { position: sticky; top: calc(var(--nav-h) + 24px); display: grid; gap: 28px; }
+.post-toc ol { padding-left: 1.2em; font-size: 14px; color: var(--soft); }
+.post-toc li + li { margin-top: 8px; }
+.post-toc a:hover { color: var(--gold); }
+.post-side__box { border: 1px solid var(--line); padding: 22px; font-size: 15px; }
+.post-side__box p + p { margin-top: 10px; }
+.post-side__btns { display: grid; gap: 10px; margin-top: 16px; }
+.post-side__btns > * { justify-content: center; text-align: center; }
+
+.post-cta { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.post-cta__inner { position: relative; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
+.post-cta__lead { margin-top: 22px; max-width: 60ch; color: var(--soft); }
+.post-cta__actions { display: grid; gap: 12px; }
+.post-cta__actions > * { justify-content: center; text-align: center; }
+
+.blog-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 48px; }
+.blog-chips a { font-family: var(--f-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; border: 1px solid var(--line); padding: 10px 14px; color: var(--soft); }
+.blog-chips a:hover, .blog-chips a[aria-current] { border-color: var(--gold); color: var(--gold); }
+
+.post-feature { margin-bottom: 64px; border: 1px solid var(--line); }
+.post-feature__link { display: grid; grid-template-columns: 1.2fr 1fr; }
+.post-feature__img img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 10; }
+.post-feature__body { padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 18px; justify-content: center; }
+.post-feature__body .mono { color: var(--gold); }
+.post-feature__title { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; color: var(--white); font-size: clamp(28px, 3.4vw, 48px); line-height: 1; }
+.post-feature__body .btn { align-self: flex-start; }
+
+.post-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 44px 32px; margin-top: 40px; }
+.post-card__link { display: block; }
+.post-card__img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; filter: saturate(.85); transition: filter .4s var(--ease); }
+.post-card__link:hover .post-card__img img { filter: saturate(1.1); }
+.post-card__meta { display: flex; justify-content: space-between; gap: 12px; color: var(--gold); margin-top: 16px; font-size: 11px; }
+.post-card__meta time { color: var(--muted); }
+.post-card__title { font-family: var(--f-display); font-weight: 600; color: var(--white); font-size: 22px; line-height: 1.15; margin-top: 10px; text-transform: none; }
+.post-card__link:hover .post-card__title { color: var(--neon); }
+.post-card__desc { color: var(--soft); font-size: 15px; margin-top: 8px; }
+
+@media (max-width: 980px) {
+  .post-grid, .post-cta__inner, .post-feature__link { grid-template-columns: 1fr; }
+  .post-side { position: static; }
+  .post-body { font-size: 17px; }
+}
