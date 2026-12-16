@@ -34,8 +34,9 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/catalog.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +80,7 @@
           "https://schema.org/Saturday",
           "https://schema.org/Sunday"
         ],
-        "opens": "10:00",
+        "opens": "09:00",
         "closes": "21:00"
       },
       "sameAs": [
@@ -354,7 +355,7 @@
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -369,7 +370,7 @@
 <header class="nav" id="nav">
   <a href="index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a>
+    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a><a href="reviews.html">Reviews</a>
     <div class="nav__mobile-extra"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="mono" href="tel:+18166002166">816-600-2166</a></div>
   </nav>
   <div class="nav__right"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="nav__call mono" href="tel:+18166002166">816-600-2166</a></div>
@@ -380,8 +381,8 @@
   <canvas class="smoke" data-density=".9" data-center=".55" data-glow=".5" data-seed="42" aria-hidden="true"></canvas>
   <div class="phero__photo">
     <picture>
-      <source type="image/webp" srcset="assets/img/cat-glassware.webp">
-      <img src="assets/img/cat-glassware.jpg" width="774" height="690" alt="Glass display cases with water pipes and glassware at LowKey Smoke Co." fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="assets/img/categories/glassware.webp">
+      <img src="assets/img/categories/glassware.jpg" width="1200" height="1500" alt="Glass water pipes, gravity infusers and silicone pipes at LowKey Smoke Co." fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="phero__inner wrap">
@@ -415,6 +416,95 @@
   </div>
 </section>
 
+<!-- CATALOG:DEPT -->
+<section class="band band--tight" id="in-store-products" aria-labelledby="dept-products-title">
+  <div class="wrap">
+    <div class="pdp-rel__head"><div><p class="mono" style="color:var(--gold);margin-bottom:14px">Spotted in store · December 2026</p><h2 class="h2 category-heading" id="dept-products-title">Glassware <em>in stock</em></h2></div><a class="btn-ghost" href="catalog.html?dept=glassware#browse">Filter all 10 →</a></div>
+    <ul class="cchips" aria-label="Categories in Glassware"><li><a href="catalog.html?cat=glass-and-water-pipes#browse">Glass &amp; Water Pipes <span class="mono">7</span></a></li><li><a href="catalog.html?cat=silicone-pipes#browse">Silicone Pipes <span class="mono">3</span></a></li></ul>
+    <ul class="pcards"><li class="pcard" data-n="39" data-name="lookah glass bowl set with display stand" data-brand="lookah" data-brand-name="lookah" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="lookah glass bowl set with display stand lookah character bowls rocket stand glass water pipes glassware lk 039 a retail set of handcrafted glass herb bowls presented on a rotating rocket shaped display stand with lookah printed on the rocket lookah s own listing describes hand blown bowls with a 14mm male joint and a four tier rotating rocket stand">
+  <a class="pcard__link" href="products/lookah-glass-bowl-set.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/lookah-glass-bowl-set-sm.webp"><img src="assets/img/products/lookah-glass-bowl-set-sm.jpg" width="480" height="480" alt="Lookah Glass Bowl Set with Display Stand" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#039</span></span>
+    <h3 class="pcard__name">Lookah Glass Bowl Set with Display Stand</h3>
+    <span class="pcard__brand">Lookah</span><span class="pcard__variant">Character bowls + rocket stand</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="40" data-name="raw cone pipe" data-brand="raw" data-brand-name="raw" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="raw cone pipe raw collectible capsule tin glass water pipes glassware lk 040 a limited edition borosilicate glass hand pipe shaped like a raw cone with a textured ash style tip it is sold tucked inside a collectible mini josh capsule tin case for storage and travel">
+  <a class="pcard__link" href="products/raw-cone-pipe.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-cone-pipe-sm.webp"><img src="assets/img/products/raw-cone-pipe-sm.jpg" width="480" height="480" alt="RAW Cone Pipe" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#040</span></span>
+    <h3 class="pcard__name">RAW Cone Pipe</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Collectible capsule tin</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="41" data-name="raw glass gravity cone" data-brand="raw" data-brand-name="raw" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="raw glass gravity cone raw glass water pipes glassware lk 041 a glass gravity device built for a raw cone using water and gravity pressure to fill the inner bottle shaped smoke chamber with smoke the cone holder can be swapped for a 19mm male bowl to convert it into a gravity bong">
+  <a class="pcard__link" href="products/raw-glass-gravity-cone.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-glass-gravity-cone-sm.webp"><img src="assets/img/products/raw-glass-gravity-cone-sm.jpg" width="480" height="480" alt="RAW Glass Gravity Cone" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#041</span></span>
+    <h3 class="pcard__name">RAW Glass Gravity Cone</h3>
+    <span class="pcard__brand">RAW</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="42" data-name="raw rawktoberfest prost &amp; smoke stein" data-brand="raw" data-brand-name="raw" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="raw rawktoberfest prost smoke stein raw 2026 prost and roll glass water pipes glassware lk 042 a limited edition clear glass beer stein with an integrated smoking setup in its base made for rawktoberfest 2026 the handle acts as the mouthpiece and the front label carries the 2026 cartoon beer and dachshund artwork with prost and roll text">
+  <a class="pcard__link" href="products/raw-rawktoberfest-stein.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-rawktoberfest-stein-sm.webp"><img src="assets/img/products/raw-rawktoberfest-stein-sm.jpg" width="480" height="480" alt="RAW RAWktoberfest Prost &amp; Smoke Stein" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#042</span></span>
+    <h3 class="pcard__name">RAW RAWktoberfest Prost &amp; Smoke Stein</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">2026 “Prost and Roll”</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="43" data-name="sense glass rainbow beaker water pipe" data-brand="sense-glass" data-brand-name="sense glass" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="0" data-price="" data-search="sense glass rainbow beaker water pipe sense glass rainbow striped glass water pipes glassware lk 043 a clear glass beaker water pipe with rainbow striped glasswork on the neck top piece and angled side tube">
+  <a class="pcard__link" href="products/sense-glass-beaker.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/sense-glass-beaker-sm.webp"><img src="assets/img/products/sense-glass-beaker-sm.jpg" width="480" height="480" alt="Sense Glass Rainbow Beaker Water Pipe" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#043</span></span>
+    <h3 class="pcard__name">Sense Glass Rainbow Beaker Water Pipe</h3>
+    <span class="pcard__brand">Sense Glass</span><span class="pcard__variant">Rainbow striped</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="44" data-name="stündenglass gravity infuser" data-brand="st-ndenglass" data-brand-name="stündenglass" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="stundenglass gravity infuser stundenglass glass water pipes glassware lk 044 a patented 360 rotating gravity infuser with two borosilicate glass globes on an aircraft grade anodized aluminum frame cascading water displacement creates kinetic motion and opposing airflow for smooth contactless delivery it connects to smoking or vaporization devices with a 14 mm male joint">
+  <a class="pcard__link" href="products/stundenglass-gravity-infuser.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/stundenglass-gravity-infuser-sm.webp"><img src="assets/img/products/stundenglass-gravity-infuser-sm.jpg" width="480" height="480" alt="Stündenglass Gravity Infuser" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#044</span></span>
+    <h3 class="pcard__name">Stündenglass Gravity Infuser</h3>
+    <span class="pcard__brand">Stündenglass</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="45" data-name="wulf mods curv hand pipe" data-brand="wulf-mods" data-brand-name="wulf mods" data-cat="glass-and-water-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="wulf mods curv hand pipe wulf mods sherlock style glass water pipes glassware lk 045 a sherlock style dry herb hand pipe made from extra thick borosilicate glass it has an elongated curved neck an extra deep bowl and a thumb operated carb and it can stand free on added glass nubs">
+  <a class="pcard__link" href="products/wulf-mods-curv-hand-pipe.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/wulf-mods-curv-hand-pipe-sm.webp"><img src="assets/img/products/wulf-mods-curv-hand-pipe-sm.jpg" width="413" height="480" alt="Wulf Mods Curv Hand Pipe" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Glass &amp; Water Pipes</span><span>#045</span></span>
+    <h3 class="pcard__name">Wulf Mods Curv Hand Pipe</h3>
+    <span class="pcard__brand">Wulf Mods</span><span class="pcard__variant">Sherlock style</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="92" data-name="eyce mini beaker" data-brand="eyce" data-brand-name="eyce" data-cat="silicone-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="eyce mini beaker eyce silicone pipes glassware lk 092 a compact silicone water pipe that is roughly half the size of the full eyce beaker with storage in the base for extra material it is designed for travel and is backed by eyce s lifetime warranty">
+  <a class="pcard__link" href="products/eyce-mini-beaker.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/eyce-mini-beaker-sm.webp"><img src="assets/img/products/eyce-mini-beaker-sm.jpg" width="480" height="480" alt="Eyce Mini Beaker" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Silicone Pipes</span><span>#092</span></span>
+    <h3 class="pcard__name">Eyce Mini Beaker</h3>
+    <span class="pcard__brand">Eyce</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="93" data-name="eyce shorty" data-brand="eyce" data-brand-name="eyce" data-cat="silicone-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="eyce shorty eyce silicone pipes glassware lk 093 a compact unbreakable silicone one hitter with a snap in glass bowl that can be removed for cleaning with a nozzle swap it can be converted into a compact honey straw and it is backed by eyce s lifetime warranty">
+  <a class="pcard__link" href="products/eyce-shorty.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/eyce-shorty-sm.webp"><img src="assets/img/products/eyce-shorty-sm.jpg" width="480" height="480" alt="Eyce Shorty" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Silicone Pipes</span><span>#093</span></span>
+    <h3 class="pcard__name">Eyce Shorty</h3>
+    <span class="pcard__brand">Eyce</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="94" data-name="eyce spoon" data-brand="eyce" data-brand-name="eyce" data-cat="silicone-pipes" data-dept="glassware" data-verified="1" data-price="" data-search="eyce spoon eyce silicone pipes glassware lk 094 a silicone spoon hand pipe with an inlaid borosilicate glass bowl built to hold a poker and material in one kit the silicone body is designed to be durable for everyday and travel use and is backed by eyce s lifetime warranty">
+  <a class="pcard__link" href="products/eyce-spoon.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/eyce-spoon-sm.webp"><img src="assets/img/products/eyce-spoon-sm.jpg" width="480" height="480" alt="Eyce Spoon" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Silicone Pipes</span><span>#094</span></span>
+    <h3 class="pcard__name">Eyce Spoon</h3>
+    <span class="pcard__brand">Eyce</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li></ul>
+  </div>
+</section>
+<!-- /CATALOG:DEPT -->
 <section class="band band--tight category-visit" aria-labelledby="category-visit-title">
   <div class="wrap category-visit__inner">
     <div>
@@ -422,7 +512,7 @@
       <p>Bring the removable part or a photo of the connection, along with any measurements you have. Ask the team to check the fit before you purchase a replacement.</p>
     </div>
     <div>
-      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 10 AM to 9 PM.</p>
+      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 9 AM to 9 PM.</p>
       <div class="ctas">
         <a class="btn" href="tel:+18166002166">Call 816-600-2166</a>
         <a class="btn-ghost" href="visit.html">Store hours &amp; directions</a>
@@ -447,7 +537,7 @@
     <div>
       <img class="footer__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -455,11 +545,11 @@
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
       <div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div>
     </div>
   </div>
@@ -470,6 +560,7 @@
   </div>
 </footer>
 <script src="js/smoke.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=5" defer></script>
+<script src="js/search.js?v=2" defer></script>
 </body>
 </html>

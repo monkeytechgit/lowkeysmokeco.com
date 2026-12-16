@@ -169,4 +169,10 @@
       <image:loc>https://lowkeysmokeco.com/assets/img/humidor.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/reviews.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

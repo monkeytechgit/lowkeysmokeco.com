@@ -34,8 +34,9 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/catalog.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +80,7 @@
           "https://schema.org/Saturday",
           "https://schema.org/Sunday"
         ],
-        "opens": "10:00",
+        "opens": "09:00",
         "closes": "21:00"
       },
       "sameAs": [
@@ -354,7 +355,7 @@
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -369,7 +370,7 @@
 <header class="nav" id="nav">
   <a href="index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a>
+    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a><a href="reviews.html">Reviews</a>
     <div class="nav__mobile-extra"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="mono" href="tel:+18166002166">816-600-2166</a></div>
   </nav>
   <div class="nav__right"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="nav__call mono" href="tel:+18166002166">816-600-2166</a></div>
@@ -380,8 +381,8 @@
   <canvas class="smoke" data-density=".9" data-center=".55" data-glow=".5" data-seed="44" aria-hidden="true"></canvas>
   <div class="phero__photo">
     <picture>
-      <source type="image/webp" srcset="assets/img/cat-rolling.webp">
-      <img src="assets/img/cat-rolling.jpg" width="1090" height="620" alt="Rolling papers and wraps on the rolling essentials wall at LowKey Smoke Co." fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="assets/img/categories/rolling-essentials.webp">
+      <img src="assets/img/categories/rolling-essentials.jpg" width="1200" height="1500" alt="Rolling papers, leaf wraps and cigarillos at LowKey Smoke Co." fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="phero__inner wrap">
@@ -415,6 +416,167 @@
   </div>
 </section>
 
+<!-- CATALOG:DEPT -->
+<section class="band band--tight" id="in-store-products" aria-labelledby="dept-products-title">
+  <div class="wrap">
+    <div class="pdp-rel__head"><div><p class="mono" style="color:var(--gold);margin-bottom:14px">Spotted in store · December 2026</p><h2 class="h2 category-heading" id="dept-products-title">Rolling Essentials <em>in stock</em></h2></div><a class="btn-ghost" href="catalog.html?dept=rolling-essentials#browse">Filter all 19 →</a></div>
+    <ul class="cchips" aria-label="Categories in Rolling Essentials"><li><a href="catalog.html?cat=cigarillos-and-wraps#browse">Cigarillos &amp; Wraps <span class="mono">8</span></a></li><li><a href="catalog.html?cat=cigars#browse">Cigars <span class="mono">5</span></a></li><li><a href="catalog.html?cat=grinders-and-rolling-accessories#browse">Grinders &amp; Rolling Accessories <span class="mono">6</span></a></li></ul>
+    <ul class="pcards"><li class="pcard" data-n="11" data-name="backwoods bourbon dark leaf reserve" data-brand="backwoods" data-brand-name="backwoods" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="backwoods bourbon dark leaf reserve backwoods bourbon dark leaf reserve cigarillos wraps rolling essentials lk 011 a limited seasonal backwoods cigarillo with a bold dark leaf wrapper and a smooth bourbon inspired finish retailer descriptions present it as richer and fuller bodied than standard backwoods blends with warm sweetness throughout">
+  <a class="pcard__link" href="products/backwoods-bourbon-dark-leaf-reserve.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/backwoods-bourbon-dark-leaf-reserve-sm.webp"><img src="assets/img/products/backwoods-bourbon-dark-leaf-reserve-sm.jpg" width="480" height="480" alt="Backwoods Bourbon Dark Leaf Reserve" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#011</span></span>
+    <h3 class="pcard__name">Backwoods Bourbon Dark Leaf Reserve</h3>
+    <span class="pcard__brand">Backwoods</span><span class="pcard__variant">Bourbon Dark Leaf · Reserve</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="12" data-name="backwoods det caddy cream" data-brand="backwoods" data-brand-name="backwoods" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="backwoods det caddy cream backwoods detroit limited edition cigarillos wraps rolling essentials lk 012 a limited edition backwoods city series cigarillo also listed as detroit caddy cream it layers a sweet vanilla cream flavor over the brand s natural leaf wrapper in its rustic tapered format">
+  <a class="pcard__link" href="products/backwoods-det-caddy-cream.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/backwoods-det-caddy-cream-sm.webp"><img src="assets/img/products/backwoods-det-caddy-cream-sm.jpg" width="480" height="480" alt="Backwoods DET Caddy Cream" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#012</span></span>
+    <h3 class="pcard__name">Backwoods DET Caddy Cream</h3>
+    <span class="pcard__brand">Backwoods</span><span class="pcard__variant">Detroit · Limited Edition</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="13" data-name="backwoods philly broad street sweet" data-brand="backwoods" data-brand-name="backwoods" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="backwoods philly broad street sweet backwoods philadelphia limited edition cigarillos wraps rolling essentials lk 013 a philadelphia themed limited edition in the backwoods city series built around a sweet aromatic profile it keeps the brand s rustic natural leaf construction with an unfinished head and frayed foot in a resealable pouch">
+  <a class="pcard__link" href="products/backwoods-philly-broad-street-sweet.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/backwoods-philly-broad-street-sweet-sm.webp"><img src="assets/img/products/backwoods-philly-broad-street-sweet-sm.jpg" width="480" height="480" alt="Backwoods Philly Broad Street Sweet" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#013</span></span>
+    <h3 class="pcard__name">Backwoods Philly Broad Street Sweet</h3>
+    <span class="pcard__brand">Backwoods</span><span class="pcard__variant">Philadelphia · Limited Edition</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="14" data-name="backwoods strawberries n cream" data-brand="backwoods" data-brand-name="backwoods" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="backwoods strawberries n cream backwoods limited edition cigarillos wraps rolling essentials lk 014 a limited edition backwoods natural leaf cigarillo with a strawberries and cream dessert flavor profile it was reported as a new limited edition launch moving through wholesale distribution in november 2026 following the brand s pattern of dessert cream limited releases">
+  <a class="pcard__link" href="products/backwoods-strawberries-n-cream.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/backwoods-strawberries-n-cream-sm.webp"><img src="assets/img/products/backwoods-strawberries-n-cream-sm.jpg" width="480" height="480" alt="Backwoods Strawberries N Cream" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#014</span></span>
+    <h3 class="pcard__name">Backwoods Strawberries N Cream</h3>
+    <span class="pcard__brand">Backwoods</span><span class="pcard__variant">Limited Edition</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="15" data-name="cookies &amp; cream leaf wraps" data-brand="looseleaf" data-brand-name="looseleaf" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="cookies cream leaf wraps looseleaf cookies cream cigarillos wraps rolling essentials lk 015 the original looseleaf x cookies collaboration wrap bringing a rich sweet cookies and cream flavor to premium natural leaf looseleaf describes it as smooth and full flavored with a slow burn and made from premium whole leaf tobacco">
+  <a class="pcard__link" href="products/cookies-cream-leaf-wraps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/cookies-cream-leaf-wraps-sm.webp"><img src="assets/img/products/cookies-cream-leaf-wraps-sm.jpg" width="480" height="480" alt="Cookies &amp; Cream Leaf Wraps by LooseLeaf" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#015</span></span>
+    <h3 class="pcard__name">Cookies &amp; Cream Leaf Wraps</h3>
+    <span class="pcard__brand">LooseLeaf</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="16" data-name="looseleaf cookies pound cake wraps" data-brand="looseleaf" data-brand-name="looseleaf" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="looseleaf cookies pound cake wraps looseleaf pound cake cigarillos wraps rolling essentials lk 016 a flavor in looseleaf s cookies range of whole leaf tobacco wraps with a pound cake flavor profile distributor information describes the wraps as cut and trimmed for rolling and packed in resealable 2 count packs">
+  <a class="pcard__link" href="products/looseleaf-cookies-pound-cake-wraps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/looseleaf-cookies-pound-cake-wraps-sm.webp"><img src="assets/img/products/looseleaf-cookies-pound-cake-wraps-sm.jpg" width="452" height="480" alt="LooseLeaf Cookies Pound Cake Wraps" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#016</span></span>
+    <h3 class="pcard__name">LooseLeaf Cookies Pound Cake Wraps</h3>
+    <span class="pcard__brand">LooseLeaf</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="17" data-name="looseleaf x cookies cinnamon milk wraps" data-brand="looseleaf" data-brand-name="looseleaf" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="looseleaf x cookies cinnamon milk wraps looseleaf cinnamon milk cigarillos wraps rolling essentials lk 017 a looseleaf x cookies collaboration wrap blending sweet creamy cinnamon flavor with looseleaf s signature slow burn natural leaf looseleaf presents it as a premium 2 pack format following the original cookies cream collaboration">
+  <a class="pcard__link" href="products/looseleaf-cookies-cinnamon-milk-wraps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/looseleaf-cookies-cinnamon-milk-wraps-sm.webp"><img src="assets/img/products/looseleaf-cookies-cinnamon-milk-wraps-sm.jpg" width="480" height="480" alt="LooseLeaf x Cookies Cinnamon Milk Wraps" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#017</span></span>
+    <h3 class="pcard__name">LooseLeaf x Cookies Cinnamon Milk Wraps</h3>
+    <span class="pcard__brand">LooseLeaf</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="18" data-name="purple dream wraps" data-brand="looseleaf" data-brand-name="looseleaf" data-cat="cigarillos-and-wraps" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="purple dream wraps looseleaf purple dream cigarillos wraps rolling essentials lk 018 premium natural leaf wraps described by looseleaf as rich deep and smooth cut for a slow even burn and an easy roll they are made from premium whole leaf tobacco with two wraps per pack">
+  <a class="pcard__link" href="products/purple-dream-wraps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/purple-dream-wraps-sm.webp"><img src="assets/img/products/purple-dream-wraps-sm.jpg" width="452" height="480" alt="Purple Dream Wraps by LooseLeaf" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigarillos &amp; Wraps</span><span>#018</span></span>
+    <h3 class="pcard__name">Purple Dream Wraps</h3>
+    <span class="pcard__brand">LooseLeaf</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="19" data-name="acid cigars" data-brand="acid-drew-estate" data-brand-name="acid (drew estate)" data-cat="cigars" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="acid cigars acid drew estate cigars rolling essentials lk 019 acid is drew estate s infused premium cigar line handmade in esteli nicaragua from long filler tobacco cured in aroma rooms with herbs essential oils and botanicals the line is color coded into families blue gold purple green acid 20 and others with different aromatic profiles">
+  <a class="pcard__link" href="products/acid-cigars.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/acid-cigars-sm.webp"><img src="assets/img/products/acid-cigars-sm.jpg" width="480" height="81" alt="ACID Cigars" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigars</span><span>#019</span></span>
+    <h3 class="pcard__name">ACID Cigars</h3>
+    <span class="pcard__brand">ACID (Drew Estate)</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="20" data-name="deadwood fat bottom betty toro" data-brand="deadwood-drew-estate" data-brand-name="deadwood (drew estate)" data-cat="cigars" data-dept="rolling-essentials" data-verified="1" data-price="12.99" data-search="deadwood fat bottom betty toro deadwood drew estate toro 6 x 50 cigars rolling essentials lk 020 a handmade cigar made by drew estate for deadwood tobacco co in a 6 x 50 toro vitola smokingpipes describes the deadwood line as maduro wrapped cigars blended with aromatic and exotic tobaccos that bring out the cigars natural sweetness with the blend otherwise kept secret by drew estate">
+  <a class="pcard__link" href="products/deadwood-fat-bottom-betty-toro.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/deadwood-fat-bottom-betty-toro-sm.webp"><img src="assets/img/products/deadwood-fat-bottom-betty-toro-sm.jpg" width="480" height="60" alt="Deadwood Fat Bottom Betty Toro" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigars</span><span>#020</span></span>
+    <h3 class="pcard__name">Deadwood Fat Bottom Betty Toro</h3>
+    <span class="pcard__brand">Deadwood (Drew Estate)</span><span class="pcard__variant">Toro · 6 x 50</span>
+    <span class="pcard__foot"><span class="pcard__price">$12.99</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="21" data-name="macanudo ecuadorian shade gigante" data-brand="macanudo" data-brand-name="macanudo" data-cat="cigars" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="macanudo ecuadorian shade gigante macanudo gigante 6 x 60 cigars rolling essentials lk 021 a large format cigar in the macanudo ecuadorian shade line handcrafted with an ecuadorian shade ecuadorian connecticut wrapper cigar circus describes it as mild to medium in body with notes of cream cedar and toasted nuts and an extended smoking experience from its gigante size other retailer listings describe the gigante as a box pressed 6 x 60">
+  <a class="pcard__link" href="products/macanudo-ecuadorian-shade-gigante.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/macanudo-ecuadorian-shade-gigante-sm.webp"><img src="assets/img/products/macanudo-ecuadorian-shade-gigante-sm.jpg" width="384" height="480" alt="Macanudo Ecuadorian Shade Gigante" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigars</span><span>#021</span></span>
+    <h3 class="pcard__name">Macanudo Ecuadorian Shade Gigante</h3>
+    <span class="pcard__brand">Macanudo</span><span class="pcard__variant">Gigante · 6 x 60</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="22" data-name="macanudo inspirado white toro" data-brand="macanudo" data-brand-name="macanudo" data-cat="cigars" data-dept="rolling-essentials" data-verified="1" data-price="11.09" data-search="macanudo inspirado white toro macanudo toro 6 1 2 x 50 cigars rolling essentials lk 022 a handmade toro in the macanudo inspirado white line with an ecuadorian connecticut shade wrapper over an indonesian binder and nicaraguan and mexican filler">
+  <a class="pcard__link" href="products/macanudo-inspirado-white-toro.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/macanudo-inspirado-white-toro-sm.webp"><img src="assets/img/products/macanudo-inspirado-white-toro-sm.jpg" width="480" height="56" alt="Macanudo Inspirado White Toro" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigars</span><span>#022</span></span>
+    <h3 class="pcard__name">Macanudo Inspirado White Toro</h3>
+    <span class="pcard__brand">Macanudo</span><span class="pcard__variant">Toro · 6 1/2 x 50</span>
+    <span class="pcard__foot"><span class="pcard__price">$11.09</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="23" data-name="tabak especial robusto dulce" data-brand="tabak-especial-drew-estate" data-brand-name="tabak especial (drew estate)" data-cat="cigars" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="tabak especial robusto dulce tabak especial drew estate robusto 5 x 54 cigars rolling essentials lk 023 a mild coffee infused handmade cigar with a nicaraguan coffee aroma and warm tobacco sweetness handmade in nicaragua at the la gran fabrica drew estate factory neptune cigar notes the cigars are aged for 2 years after rolling giving a mellow flavor profile">
+  <a class="pcard__link" href="products/tabak-especial-robusto-dulce.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/tabak-especial-robusto-dulce-sm.webp"><img src="assets/img/products/tabak-especial-robusto-dulce-sm.jpg" width="480" height="80" alt="Tabak Especial Robusto Dulce" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cigars</span><span>#023</span></span>
+    <h3 class="pcard__name">Tabak Especial Robusto Dulce</h3>
+    <span class="pcard__brand">Tabak Especial (Drew Estate)</span><span class="pcard__variant">Robusto · 5 x 54</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="46" data-name="futurola the original cones — slim 98/26" data-brand="futurola" data-brand-name="futurola" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="futurola the original cones slim 98 26 futurola slim 98 26 800 count grinders rolling accessories rolling essentials lk 046 a bulk tower box of 800 artisanal pre rolled cones in futurola s slim size format made to be filled in minutes with futurola knockbox machines or other standard filling devices the cones are handcrafted with thin papers from france and spain and organic arabic gum from the acacia tree">
+  <a class="pcard__link" href="products/futurola-slim-cones.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/futurola-slim-cones-sm.webp"><img src="assets/img/products/futurola-slim-cones-sm.jpg" width="480" height="480" alt="Futurola The Original Cones — Slim 98/26" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#046</span></span>
+    <h3 class="pcard__name">Futurola The Original Cones — Slim 98/26</h3>
+    <span class="pcard__brand">Futurola</span><span class="pcard__variant">Slim 98/26 · 800 count</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="47" data-name="human grade plastic grinder" data-brand="human-grade" data-brand-name="human grade" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="human grade plastic grinder human grade assorted colors grinders rolling accessories rolling essentials lk 047 a low cost plastic herb grinder sold in assorted bright colors in retail counter displays retail listings describe the human grade plastic grinder display as a 24 piece assortment of 2 inch plastic grinders">
+  <a class="pcard__link" href="products/human-grade-plastic-grinder.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/human-grade-plastic-grinder-sm.webp"><img src="assets/img/products/human-grade-plastic-grinder-sm.jpg" width="480" height="480" alt="Human Grade Plastic Grinder" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#047</span></span>
+    <h3 class="pcard__name">Human Grade Plastic Grinder</h3>
+    <span class="pcard__brand">Human Grade</span><span class="pcard__variant">Assorted colors</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="48" data-name="raw classic rolling papers" data-brand="raw" data-brand-name="raw" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="raw classic rolling papers raw classic grinders rolling accessories rolling essentials lk 048 raw classic is the brand s original unrefined rolling paper made from natural plant fibers with a natural acacia gumline and no chlorine dyes or burn additives its criss cross watermark is designed to help the paper burn slow smooth and even the raw wall in store is stocked almost entirely with raw paper products in tan classic style packaging">
+  <a class="pcard__link" href="products/raw-classic-rolling-papers.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-classic-rolling-papers-sm.webp"><img src="assets/img/products/raw-classic-rolling-papers-sm.jpg" width="480" height="455" alt="RAW Classic Rolling Papers" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#048</span></span>
+    <h3 class="pcard__name">RAW Classic Rolling Papers</h3>
+    <span class="pcard__brand">RAW</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="49" data-name="raw metal rolling tray skate deck" data-brand="raw" data-brand-name="raw" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="raw metal rolling tray skate deck raw skate deck shape grinders rolling accessories rolling essentials lk 049 a pressed metal rolling tray shaped like a skateboard deck with raised curved edges and colorful graffiti style artwork at about 42cm it is described by retailers as raw s largest rolling tray giving ample room to grind roll and load">
+  <a class="pcard__link" href="products/raw-metal-rolling-tray-skate-deck.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-metal-rolling-tray-skate-deck-sm.webp"><img src="assets/img/products/raw-metal-rolling-tray-skate-deck-sm.jpg" width="330" height="330" alt="RAW Metal Rolling Tray Skate Deck" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#049</span></span>
+    <h3 class="pcard__name">RAW Metal Rolling Tray Skate Deck</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Skate deck shape</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="50" data-name="raw cone tubes" data-brand="raw" data-brand-name="raw" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="0" data-price="" data-search="raw cone tubes raw grinders rolling accessories rolling essentials lk 050 a cardboard raw counter display holding rows of individual beige tubes each printed raw and capped in red on the lower shelf of the central island display only the raw branding and the tube format are clear in store">
+  <a class="pcard__link" href="products/raw-tubes.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-tubes-sm.webp"><img src="assets/img/products/raw-tubes-sm.jpg" width="402" height="480" alt="RAW Cone Tubes" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#050</span></span>
+    <h3 class="pcard__name">RAW Cone Tubes</h3>
+    <span class="pcard__brand">RAW</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="51" data-name="wulf mods spatter grinder" data-brand="wulf-mods" data-brand-name="wulf mods" data-cat="grinders-and-rolling-accessories" data-dept="rolling-essentials" data-verified="1" data-price="" data-search="wulf mods spatter grinder wulf mods spatter finish 4 piece grinders rolling accessories rolling essentials lk 051 a four piece dry herb grinder with two sets of grinding teeth a holding chamber for ground material and a bottom kief catcher wulf mods sells this grinder in spatter color finishes that match the speckled grinders in store">
+  <a class="pcard__link" href="products/wulf-mods-spatter-grinder.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/wulf-mods-spatter-grinder-sm.webp"><img src="assets/img/products/wulf-mods-spatter-grinder-sm.jpg" width="413" height="480" alt="Wulf Mods Spatter Grinder" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Grinders &amp; Rolling Accessories</span><span>#051</span></span>
+    <h3 class="pcard__name">Wulf Mods Spatter Grinder</h3>
+    <span class="pcard__brand">Wulf Mods</span><span class="pcard__variant">Spatter finish · 4-piece</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li></ul>
+  </div>
+</section>
+<!-- /CATALOG:DEPT -->
 <section class="band band--tight category-visit" aria-labelledby="category-visit-title">
   <div class="wrap category-visit__inner">
     <div>
@@ -422,7 +584,7 @@
       <p>Call with the brand and size printed on your package. If you are open to a different brand, mention the material or format you prefer so we can describe the closest options in store.</p>
     </div>
     <div>
-      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 10 AM to 9 PM.</p>
+      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 9 AM to 9 PM.</p>
       <div class="ctas">
         <a class="btn" href="tel:+18166002166">Call 816-600-2166</a>
         <a class="btn-ghost" href="visit.html">Store hours &amp; directions</a>
@@ -447,7 +609,7 @@
     <div>
       <img class="footer__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -455,11 +617,11 @@
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
       <div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div>
     </div>
   </div>
@@ -470,6 +632,7 @@
   </div>
 </footer>
 <script src="js/smoke.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=5" defer></script>
+<script src="js/search.js?v=2" defer></script>
 </body>
 </html>

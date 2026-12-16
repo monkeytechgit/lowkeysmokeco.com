@@ -60,4 +60,4 @@ Vape laws vary by state, city and country. Some countries ban vapes entirely or 
 
 ## Before you leave town
 
-Stock up on pods, coils or a travel case at LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 10 AM–9 PM. Call 816-600-2166 to check stock. Adults 21+.
+Stock up on pods, coils or a travel case at LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 9 AM–9 PM. Call 816-600-2166 to check stock. Adults 21+.

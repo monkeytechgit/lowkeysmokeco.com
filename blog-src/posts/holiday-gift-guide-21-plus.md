@@ -69,4 +69,4 @@ Papers, cones, tips, screens, hemp wick, a pocket lighter, a small grinder, clea
 
 ## Shop local in Lee’s Summit
 
-LowKey Smoke Co. is at 602 Rte 291, open every day 10 AM–9 PM through the holidays. Ask the team for gift ideas within your budget. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+ with ID.
+LowKey Smoke Co. is at 602 Rte 291, open every day 9 AM–9 PM through the holidays. Ask the team for gift ideas within your budget. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+ with ID.

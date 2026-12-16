@@ -64,4 +64,4 @@ Disposables contain lithium batteries. See [how to dispose of a disposable vape]
 
 ## Ask in person
 
-The team at LowKey Smoke Co. in Lee’s Summit can walk you through these questions and show you what is in stock. Browse [vape products](../vape-products.html), call 816-600-2166, or stop by 602 Rte 291 — open every day, 10 AM–9 PM. Adults 21+.
+The team at LowKey Smoke Co. in Lee’s Summit can walk you through these questions and show you what is in stock. Browse [vape products](../vape-products.html), call 816-600-2166, or stop by 602 Rte 291 — open every day, 9 AM–9 PM. Adults 21+.

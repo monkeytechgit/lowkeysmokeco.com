@@ -10,7 +10,7 @@ keywords: smoke shop near Independence MO, vape shop Raytown, head shop Independ
 ask: Question from Independence/Raytown before visiting
 takeaways:
 - Route 291 connects Lee’s Summit with Independence, which makes LowKey easy to reach from the north.
-- Open every day from 10 AM to 9 PM at 602 Rte 291.
+- Open every day from 9 AM to 9 PM at 602 Rte 291.
 - Call 816-600-2166 to confirm stock before driving.
 - Adults 21+; valid photo ID required.
 faq:
@@ -24,7 +24,7 @@ Customers from **Independence** and **Raytown** are a big part of our regulars. 
 
 **LowKey Smoke Co.**
 602 Rte 291, Lee’s Summit, MO 64086
-**Every day, 10 AM–9 PM** · 816-600-2166
+**Every day, 9 AM–9 PM** · 816-600-2166
 
 Directions from your location: see our [visit page](../visit.html).
 

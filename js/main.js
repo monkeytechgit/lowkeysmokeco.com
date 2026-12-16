@@ -21,7 +21,21 @@
     setTimeout(function () {
       var hero = $('#hero');
       if (hero && !window.LK_HERO_OK) hero.classList.add('hero--fallback', 'is-ready');
+      placeFallback();
     }, 3500);
+  }
+  // static logo sits in the gap between the kicker and the copy, never over the text
+  function placeFallback() {
+    var hero = $('#hero'), gap = hero && $('.hero__logo-space', hero), fb = hero && $('.hero__fallback', hero);
+    if (!gap || !fb) return;
+    var hb = hero.getBoundingClientRect(), r = gap.getBoundingClientRect();
+    fb.style.top = (r.top - hb.top + r.height / 2) + 'px';
+    fb.style.width = Math.max(120, Math.min(hero.clientWidth * 0.64, 560, r.height * 0.9 * 1778 / 1187)) + 'px';
+  }
+  if ($('#hero')) {
+    window.addEventListener('load', placeFallback);
+    window.addEventListener('resize', placeFallback);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeFallback);
   }
   function verified() {
     try {
@@ -97,7 +111,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && links.classList.contains('is-open')) toggle.click(); });
   }
 
-  /* ---------- Open / closed (store time: America/Chicago, daily 10–21) ---------- */
+  /* ---------- Open / closed (store time: America/Chicago, daily 9–21) ---------- */
   function chicagoNow() {
     try {
       var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', minute: 'numeric', weekday: 'long', hour12: false }).formatToParts(new Date());
@@ -105,10 +119,10 @@
       return { h: (parseInt(o.hour, 10) % 24) + parseInt(o.minute, 10) / 60, day: o.weekday };
     } catch (e) { var d = new Date(); return { h: d.getHours() + d.getMinutes() / 60, day: '' }; }
   }
-  var now = chicagoNow(), isOpen = now.h >= 10 && now.h < 21;
+  var now = chicagoNow(), isOpen = now.h >= 9 && now.h < 21;
   $$('[data-open-status]').forEach(function (el) {
     el.classList.toggle('is-closed', !isOpen);
-    el.innerHTML = '<i class="dot"></i>' + (isOpen ? 'Open now · until 9 PM' : 'Closed now · opens 10 AM');
+    el.innerHTML = '<i class="dot"></i>' + (isOpen ? 'Open now · until 9 PM' : 'Closed now · opens 9 AM');
   });
   $$('.hours [data-day]').forEach(function (el) { if (el.getAttribute('data-day') === now.day) el.classList.add('is-today'); });
 
@@ -199,15 +213,15 @@
     } catch (e) {}
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (!form.checkValidity()) { status.textContent = '// Please complete the required fields.'; form.reportValidity && form.reportValidity(); return; }
+      if (!form.checkValidity()) { status.textContent = 'Please complete the required fields.'; form.reportValidity && form.reportValidity(); return; }
       var endpoint = form.getAttribute('data-endpoint');
       if (!endpoint) { // TODO: set data-endpoint (Formspree, Netlify Forms, Basin…) once the receiving email is approved
-        status.textContent = '// Thanks! For a faster answer call 816-600-2166.'; form.reset(); return;
+        status.textContent = 'Thanks! For a faster answer call 816-600-2166.'; form.reset(); return;
       }
-      status.textContent = '// Sending…';
+      status.textContent = 'Sending…';
       fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) { status.textContent = r.ok ? '// Message sent. We’ll get back to you soon.' : '// Something went wrong — please call 816-600-2166.'; if (r.ok) form.reset(); })
-        .catch(function () { status.textContent = '// Something went wrong — please call 816-600-2166.'; });
+        .then(function (r) { status.textContent = r.ok ? 'Message sent. We’ll get back to you soon.' : 'Something went wrong — please call 816-600-2166.'; if (r.ok) form.reset(); })
+        .catch(function () { status.textContent = 'Something went wrong — please call 816-600-2166.'; });
     });
   }
 

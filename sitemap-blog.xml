@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lowkeysmokeco.com/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15,15 +15,78 @@
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/blog/topic-vapes.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/topic-glass.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/topic-rolling.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/topic-accessories.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/blog/topic-guides.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/bring-the-part-matching-replacements.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/blog/bring-the-part-matching-replacements.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/butane-torch-lighter-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/blog/butane-torch-lighter-guide.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/cones-vs-rolling-papers.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/blog/cones-vs-rolling-papers.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/ash-catchers-explained.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/cat-glassware.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lowkeysmokeco.com/blog/coil-resistance-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/blog/coil-resistance-explained.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/blog/amanita-muscaria-gummies-recall.html</loc>

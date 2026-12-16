@@ -65,4 +65,4 @@ Call 816-600-2166 with the details. The team can tell you whether a matching par
 
 ## Visit us
 
-LowKey Smoke Co., 602 Rte 291, Lee’s Summit — open every day, 10 AM–9 PM. Bring the part and your ID. Browse [glassware](../glassware.html) and [vape products](../vape-products.html). Adults 21+.
+LowKey Smoke Co., 602 Rte 291, Lee’s Summit — open every day, 9 AM–9 PM. Bring the part and your ID. Browse [glassware](../glassware.html) and [vape products](../vape-products.html). Adults 21+.

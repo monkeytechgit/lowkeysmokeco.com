@@ -62,4 +62,4 @@ A good smoke shop is where you compare **glass** side by side, find the **right 
 
 ## Visit LowKey Smoke Co.
 
-We are at 602 Rte 291 in Lee’s Summit, open every day from 10 AM to 9 PM, serving Lee’s Summit, Blue Springs, Independence, Raytown, Greenwood and the greater Kansas City area. Adults 21+ with valid ID.
+We are at 602 Rte 291 in Lee’s Summit, open every day from 9 AM to 9 PM, serving Lee’s Summit, Blue Springs, Independence, Raytown, Greenwood and the greater Kansas City area. Adults 21+ with valid ID.

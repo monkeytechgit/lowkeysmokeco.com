@@ -65,4 +65,4 @@ A shop that skips ID checks is usually cutting corners elsewhere — on products
 
 ## Visit LowKey
 
-Bring your ID to LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 10 AM–9 PM. Questions? Call 816-600-2166.
+Bring your ID to LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 9 AM–9 PM. Questions? Call 816-600-2166.

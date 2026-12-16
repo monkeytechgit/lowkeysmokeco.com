@@ -274,7 +274,7 @@
     var kick = hero.querySelector('.hero__kicker'), copy = hero.querySelector('.hero__copy');
     if (kick) top = kick.getBoundingClientRect().bottom - hb.top + h * 0.02;
     if (copy) bottom = copy.getBoundingClientRect().top - hb.top - h * 0.015;
-    if (bottom - top < h * 0.22) { top = h * 0.12; bottom = Math.max(bottom, h * 0.42); }
+    if (bottom - top < 90) { top = h * 0.12; bottom = Math.max(bottom, h * 0.42); }
 
     var px2w = visH / h;
     var boxH = (bottom - top) * px2w, boxW = visW * (w < 700 ? 0.94 : 0.62);

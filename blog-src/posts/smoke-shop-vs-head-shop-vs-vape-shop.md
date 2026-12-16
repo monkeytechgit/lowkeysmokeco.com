@@ -75,4 +75,4 @@ Specializes in cigars, pipe tobacco and related accessories, often with a walk-i
 
 LowKey Smoke Co. is a **specialty smoke shop**: [vape products](../vape-products.html), [glassware](../glassware.html), [smoking accessories](../smoking-accessories.html), [rolling essentials](../rolling-essentials.html), [lighters](../lighters-accessories.html), [other merchandise](../other-merchandise.html) and a humidor — under one roof at 602 Rte 291 in Lee’s Summit.
 
-Open every day, 10 AM–9 PM. Call 816-600-2166. Adults 21+.
+Open every day, 9 AM–9 PM. Call 816-600-2166. Adults 21+.

@@ -65,4 +65,4 @@ Do not use products inside the store, keep kids at home (it is 21+), and treat t
 
 ## Ready to visit?
 
-LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, open every day 10 AM–9 PM. Not sure where to start? Read [what to expect at LowKey](lees-summit-smoke-shop-guide.html), or call 816-600-2166.
+LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, open every day 9 AM–9 PM. Not sure where to start? Read [what to expect at LowKey](lees-summit-smoke-shop-guide.html), or call 816-600-2166.

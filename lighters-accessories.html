@@ -34,8 +34,9 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/catalog.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +80,7 @@
           "https://schema.org/Saturday",
           "https://schema.org/Sunday"
         ],
-        "opens": "10:00",
+        "opens": "09:00",
         "closes": "21:00"
       },
       "sameAs": [
@@ -340,7 +341,7 @@
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -355,7 +356,7 @@
 <header class="nav" id="nav">
   <a href="index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a>
+    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a><a href="reviews.html">Reviews</a>
     <div class="nav__mobile-extra"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="mono" href="tel:+18166002166">816-600-2166</a></div>
   </nav>
   <div class="nav__right"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="nav__call mono" href="tel:+18166002166">816-600-2166</a></div>
@@ -366,8 +367,8 @@
   <canvas class="smoke" data-density=".9" data-center=".55" data-glow=".5" data-seed="45" aria-hidden="true"></canvas>
   <div class="phero__photo">
     <picture>
-      <source type="image/webp" srcset="assets/img/cat-lighters.webp">
-      <img src="assets/img/cat-lighters.jpg" width="572" height="566" alt="Lighter display and accessories at the counter of LowKey Smoke Co." fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="assets/img/categories/lighters-accessories.webp">
+      <img src="assets/img/categories/lighters-accessories.jpg" width="1200" height="1500" alt="Zippo, RAW and refillable lighters plus lighter fuel at LowKey Smoke Co." fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="phero__inner wrap">
@@ -397,6 +398,55 @@
   </div>
 </section>
 
+<!-- CATALOG:DEPT -->
+<section class="band band--tight" id="in-store-products" aria-labelledby="dept-products-title">
+  <div class="wrap">
+    <div class="pdp-rel__head"><div><p class="mono" style="color:var(--gold);margin-bottom:14px">Spotted in store · December 2026</p><h2 class="h2 category-heading" id="dept-products-title">Lighters &amp; Accessories <em>in stock</em></h2></div><a class="btn-ghost" href="catalog.html?dept=lighters-accessories#browse">Filter all 5 →</a></div>
+    <ul class="cchips" aria-label="Categories in Lighters &amp; Accessories"><li><a href="catalog.html?cat=lighters-and-torches#browse">Lighters &amp; Torches <span class="mono">5</span></a></li></ul>
+    <ul class="pcards"><li class="pcard" data-n="73" data-name="clipper tyson limited edition lighter" data-brand="clipper" data-brand-name="clipper" data-cat="lighters-and-torches" data-dept="lighters-accessories" data-verified="1" data-price="" data-search="clipper tyson limited edition lighter clipper tyson limited edition lighters torches lighters accessories lk 073 a limited edition clipper reusable lighter line produced with mike tyson s tyson brand sold from a stacked spinning carousel display like the one in store clipper lighters are refillable and include a built in packing tool the tyson 2 0 carousel edition is sold wholesale as a 144 count carousel plus 12 free limited edition lighters">
+  <a class="pcard__link" href="products/clipper-tyson-lighter.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/clipper-tyson-lighter-sm.webp"><img src="assets/img/products/clipper-tyson-lighter-sm.jpg" width="320" height="480" alt="Clipper Tyson Limited Edition Lighter" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Lighters &amp; Torches</span><span>#073</span></span>
+    <h3 class="pcard__name">Clipper Tyson Limited Edition Lighter</h3>
+    <span class="pcard__brand">Clipper</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="74" data-name="nfl kansas city chiefs windproof lighter" data-brand="zippo" data-brand-name="zippo" data-cat="lighters-and-torches" data-dept="lighters-accessories" data-verified="1" data-price="" data-search="nfl kansas city chiefs windproof lighter zippo kansas city chiefs lighters torches lighters accessories lk 074 an officially licensed nfl zippo windproof lighter carrying kansas city chiefs artwork zippo s own chiefs listings show the team logo and wordmark on a windproof refillable all metal lighter packaged in a gift box">
+  <a class="pcard__link" href="products/zippo-nfl-kansas-city-chiefs.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/zippo-nfl-kansas-city-chiefs-sm.webp"><img src="assets/img/products/zippo-nfl-kansas-city-chiefs-sm.jpg" width="318" height="480" alt="NFL Kansas City Chiefs Windproof Lighter by Zippo" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Lighters &amp; Torches</span><span>#074</span></span>
+    <h3 class="pcard__name">NFL Kansas City Chiefs Windproof Lighter</h3>
+    <span class="pcard__brand">Zippo</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="75" data-name="raw phoenix lighter" data-brand="raw" data-brand-name="raw" data-cat="lighters-and-torches" data-dept="lighters-accessories" data-verified="1" data-price="" data-search="raw phoenix lighter raw black natural lighters torches lighters accessories lk 075 raw calls the phoenix the ultimate smoker s lighter and that exact phrase is printed on the display holding these lighters in store it is a refillable lighter with an integrated wind screen and a built in adjustable poker using electric ignition with no flint or residue">
+  <a class="pcard__link" href="products/raw-phoenix-lighter.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-phoenix-lighter-sm.webp"><img src="assets/img/products/raw-phoenix-lighter-sm.jpg" width="480" height="480" alt="RAW Phoenix Lighter" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Lighters &amp; Torches</span><span>#075</span></span>
+    <h3 class="pcard__name">RAW Phoenix Lighter</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Black / Natural</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="76" data-name="ronsonol lighter fuel" data-brand="ronsonol" data-brand-name="ronsonol" data-cat="lighters-and-torches" data-dept="lighters-accessories" data-verified="1" data-price="" data-search="ronsonol lighter fuel ronsonol yellow bottle with red cap lighters torches lighters accessories lk 076 ronsonol is a lighter fuel for wick lighters sold in a yellow bottle with a red child protective cap and pouring spout retailer listings describe it as a clean burning light petroleum distillate fuel that lights instantly it is not a butane refill">
+  <a class="pcard__link" href="products/ronsonol-lighter-fuel.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/ronsonol-lighter-fuel-sm.webp"><img src="assets/img/products/ronsonol-lighter-fuel-sm.jpg" width="202" height="480" alt="Ronsonol Lighter Fuel" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Lighters &amp; Torches</span><span>#076</span></span>
+    <h3 class="pcard__name">Ronsonol Lighter Fuel</h3>
+    <span class="pcard__brand">Ronsonol</span><span class="pcard__variant">Yellow bottle with red cap</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="77" data-name="zippo windproof lighter" data-brand="zippo" data-brand-name="zippo" data-cat="lighters-and-torches" data-dept="lighters-accessories" data-verified="1" data-price="" data-search="zippo windproof lighter zippo assorted designs lighters torches lighters accessories lk 077 zippo s classic refillable windproof lighter sold here in a wide range of graphic and matte finish designs in individual gift style boxes zippo describes its windproof lighters as all metal refillable for a lifetime of use and made in the usa with a lifetime guarantee">
+  <a class="pcard__link" href="products/zippo-windproof-lighter.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/zippo-windproof-lighter-sm.webp"><img src="assets/img/products/zippo-windproof-lighter-sm.jpg" width="338" height="480" alt="Zippo Windproof Lighter" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Lighters &amp; Torches</span><span>#077</span></span>
+    <h3 class="pcard__name">Zippo Windproof Lighter</h3>
+    <span class="pcard__brand">Zippo</span><span class="pcard__variant">Assorted designs</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li></ul>
+  </div>
+</section>
+<!-- /CATALOG:DEPT -->
 <section class="band band--tight category-visit" aria-labelledby="category-visit-title">
   <div class="wrap category-visit__inner">
     <div>
@@ -404,7 +454,7 @@
       <p>Bring the lighter model or a clear photo of its label. If you need a refill, check the manufacturer’s instructions for the correct fuel and confirm what is available before you visit.</p>
     </div>
     <div>
-      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 10 AM to 9 PM.</p>
+      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 9 AM to 9 PM.</p>
       <div class="ctas">
         <a class="btn" href="tel:+18166002166">Call 816-600-2166</a>
         <a class="btn-ghost" href="visit.html">Store hours &amp; directions</a>
@@ -429,7 +479,7 @@
     <div>
       <img class="footer__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -437,11 +487,11 @@
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
       <div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div>
     </div>
   </div>
@@ -452,6 +502,7 @@
   </div>
 </footer>
 <script src="js/smoke.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=5" defer></script>
+<script src="js/search.js?v=2" defer></script>
 </body>
 </html>

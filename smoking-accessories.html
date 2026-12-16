@@ -34,8 +34,9 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/catalog.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +80,7 @@
           "https://schema.org/Saturday",
           "https://schema.org/Sunday"
         ],
-        "opens": "10:00",
+        "opens": "09:00",
         "closes": "21:00"
       },
       "sameAs": [
@@ -354,7 +355,7 @@
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -369,7 +370,7 @@
 <header class="nav" id="nav">
   <a href="index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a>
+    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a><a href="reviews.html">Reviews</a>
     <div class="nav__mobile-extra"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="mono" href="tel:+18166002166">816-600-2166</a></div>
   </nav>
   <div class="nav__right"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="nav__call mono" href="tel:+18166002166">816-600-2166</a></div>
@@ -380,8 +381,8 @@
   <canvas class="smoke" data-density=".9" data-center=".55" data-glow=".5" data-seed="43" aria-hidden="true"></canvas>
   <div class="phero__photo">
     <picture>
-      <source type="image/webp" srcset="assets/img/cat-accessories.webp">
-      <img src="assets/img/cat-accessories.jpg" width="770" height="1010" alt="Glass case of smoking accessories and devices inside LowKey Smoke Co." fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="assets/img/categories/smoking-accessories.webp">
+      <img src="assets/img/categories/smoking-accessories.jpg" width="1200" height="1500" alt="Cleaning kits, grinders and ashtrays at LowKey Smoke Co." fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="phero__inner wrap">
@@ -415,6 +416,87 @@
   </div>
 </section>
 
+<!-- CATALOG:DEPT -->
+<section class="band band--tight" id="in-store-products" aria-labelledby="dept-products-title">
+  <div class="wrap">
+    <div class="pdp-rel__head"><div><p class="mono" style="color:var(--gold);margin-bottom:14px">Spotted in store · December 2026</p><h2 class="h2 category-heading" id="dept-products-title">Smoking Accessories <em>in stock</em></h2></div><a class="btn-ghost" href="catalog.html?dept=smoking-accessories#browse">Filter all 9 →</a></div>
+    <ul class="cchips" aria-label="Categories in Smoking Accessories"><li><a href="catalog.html?cat=ashtrays-and-storage#browse">Ashtrays &amp; Storage <span class="mono">2</span></a></li><li><a href="catalog.html?cat=cleaning-and-maintenance#browse">Cleaning &amp; Maintenance <span class="mono">5</span></a></li><li><a href="catalog.html?cat=hookah#browse">Hookah <span class="mono">2</span></a></li></ul>
+    <ul class="pcards"><li class="pcard" data-n="1" data-name="raw crystal ashtray — clear" data-brand="raw" data-brand-name="raw" data-cat="ashtrays-and-storage" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="raw crystal ashtray clear raw clear crystal glass ashtrays storage smoking accessories lk 001 a heavy round ashtray made of lead free crystal glass modelled on authentic 1950s antique ashtray designs with the raw logo etched into the base it is presented in a black gift box lined with red satin as displayed in store">
+  <a class="pcard__link" href="products/raw-crystal-ashtray.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-crystal-ashtray-sm.webp"><img src="assets/img/products/raw-crystal-ashtray-sm.jpg" width="480" height="252" alt="RAW Crystal Ashtray — Clear" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Ashtrays &amp; Storage</span><span>#001</span></span>
+    <h3 class="pcard__name">RAW Crystal Ashtray — Clear</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Clear crystal glass</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="2" data-name="raw crystal ashtray — rainbow" data-brand="raw" data-brand-name="raw" data-cat="ashtrays-and-storage" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="raw crystal ashtray rainbow raw rainbow iridescent glass ashtrays storage smoking accessories lk 002 the rainbow edition of raw s crystal glass ashtray solid lead free crystal glass with an iridescent rainbow finish in the same heavy 1950s style design as the clear version it is presented in a black gift box lined with red satin as displayed in store">
+  <a class="pcard__link" href="products/raw-crystal-ashtray-rainbow.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-crystal-ashtray-rainbow-sm.webp"><img src="assets/img/products/raw-crystal-ashtray-rainbow-sm.jpg" width="480" height="480" alt="RAW Crystal Ashtray — Rainbow" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Ashtrays &amp; Storage</span><span>#002</span></span>
+    <h3 class="pcard__name">RAW Crystal Ashtray — Rainbow</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Rainbow iridescent glass</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="24" data-name="randy&#x27;s cleaning kit" data-brand="randy-s" data-brand-name="randy&#x27;s" data-cat="cleaning-and-maintenance" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="randy s cleaning kit randy s cleaning maintenance smoking accessories lk 024 an all in one cleaning kit for glass pieces hand pipes and accessories built around randy s black label cleaner the official randy s page says the kit combines the cleaner with the essential tools needed to tackle resin buildup and hard to reach spots it is presented as a single grab and go kit">
+  <a class="pcard__link" href="products/randys-cleaning-kit.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/randys-cleaning-kit-sm.webp"><img src="assets/img/products/randys-cleaning-kit-sm.jpg" width="480" height="480" alt="Randy&#x27;s Cleaning Kit" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cleaning &amp; Maintenance</span><span>#024</span></span>
+    <h3 class="pcard__name">Randy&#x27;s Cleaning Kit</h3>
+    <span class="pcard__brand">Randy&#x27;s</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="25" data-name="randy&#x27;s snaps" data-brand="randy-s" data-brand-name="randy&#x27;s" data-cat="cleaning-and-maintenance" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="randy s snaps randy s cleaning maintenance smoking accessories lk 025 alcohol filled cotton swabs for cleaning hard to reach places on glass and devices snapping the swab with the blue line releases the alcohol from the shaft into the opposite cotton tip ready for scrubbing after which the swab is discarded">
+  <a class="pcard__link" href="products/randys-snaps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/randys-snaps-sm.webp"><img src="assets/img/products/randys-snaps-sm.jpg" width="480" height="480" alt="Randy&#x27;s Snaps" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cleaning &amp; Maintenance</span><span>#025</span></span>
+    <h3 class="pcard__name">Randy&#x27;s Snaps</h3>
+    <span class="pcard__brand">Randy&#x27;s</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="26" data-name="randy&#x27;s swipes" data-brand="randy-s" data-brand-name="randy&#x27;s" data-cat="cleaning-and-maintenance" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="randy s swipes randy s cleaning maintenance smoking accessories lk 026 individually wrapped cotton swabs pre soaked in alcohol made specifically for cleaning electronics and smoking devices retailer descriptions note they are measured to avoid damaging devices while cleaning pod systems 510 batteries atomizers chambers glass and rigs">
+  <a class="pcard__link" href="products/randys-swipes.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/randys-swipes-sm.webp"><img src="assets/img/products/randys-swipes-sm.jpg" width="320" height="480" alt="Randy&#x27;s Swipes" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cleaning &amp; Maintenance</span><span>#026</span></span>
+    <h3 class="pcard__name">Randy&#x27;s Swipes</h3>
+    <span class="pcard__brand">Randy&#x27;s</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="27" data-name="slurper mops" data-brand="glob-mops" data-brand-name="glob mops" data-cat="cleaning-and-maintenance" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="slurper mops glob mops cleaning maintenance smoking accessories lk 027 longer bendable cotton cleaning swabs developed in collaboration with jp toro the inventor of the terp slurper their extended reach helps clean down the neck and into narrow sections of compatible terp slurpers with one larger and one smaller cotton tip per mop">
+  <a class="pcard__link" href="products/slurper-mops.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/slurper-mops-sm.webp"><img src="assets/img/products/slurper-mops-sm.jpg" width="480" height="480" alt="Slurper Mops by Glob Mops" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cleaning &amp; Maintenance</span><span>#027</span></span>
+    <h3 class="pcard__name">Slurper Mops</h3>
+    <span class="pcard__brand">Glob Mops</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="28" data-name="wulf dab swabs" data-brand="wulf-mods" data-brand-name="wulf mods" data-cat="cleaning-and-maintenance" data-dept="smoking-accessories" data-verified="0" data-price="" data-search="wulf dab swabs wulf mods jumbo pack cleaning maintenance smoking accessories lk 028 a tub of wulf mods dab swabs is visible at the top right of the cleaning shelf">
+  <a class="pcard__link" href="products/wulf-dab-swabs.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/wulf-dab-swabs-sm.webp"><img src="assets/img/products/wulf-dab-swabs-sm.jpg" width="413" height="480" alt="Wulf Dab Swabs by Wulf Mods" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Cleaning &amp; Maintenance</span><span>#028</span></span>
+    <h3 class="pcard__name">Wulf Dab Swabs</h3>
+    <span class="pcard__brand">Wulf Mods</span><span class="pcard__variant">Jumbo Pack</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="52" data-name="coco nara coconut charcoal" data-brand="coco-nara" data-brand-name="coco nara" data-cat="hookah" data-dept="smoking-accessories" data-verified="1" data-price="" data-search="coco nara coconut charcoal coco nara hookah smoking accessories lk 052 coco nara is a natural hookah charcoal made from 100 compressed coconut shell in production since 2005 the natural coals are not quick light coals they are lit on a stovetop or burner and are described as clean tasting odorless and long burning with low ash">
+  <a class="pcard__link" href="products/coco-nara-coconut-charcoal.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/coco-nara-coconut-charcoal-sm.webp"><img src="assets/img/products/coco-nara-coconut-charcoal-sm.jpg" width="480" height="480" alt="Coco Nara Coconut Charcoal" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Hookah</span><span>#052</span></span>
+    <h3 class="pcard__name">Coco Nara Coconut Charcoal</h3>
+    <span class="pcard__brand">Coco Nara</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="53" data-name="coconut hookah charcoal" data-brand="unbranded" data-brand-name="zzz" data-cat="hookah" data-dept="smoking-accessories" data-verified="0" data-price="" data-search="coconut hookah charcoal hookah smoking accessories lk 053 brown retail boxes stacked on the hookah wall shelf printed coconut charcoal with a hookah related logo this is the only product information that could be read from our shelf">
+  <a class="pcard__link" href="products/coconut-charcoal.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/coconut-charcoal-sm.webp"><img src="assets/img/products/coconut-charcoal-sm.jpg" width="480" height="480" alt="Coconut Hookah Charcoal" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Hookah</span><span>#053</span></span>
+    <h3 class="pcard__name">Coconut Hookah Charcoal</h3>
+    <span class="pcard__brand">Assorted</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li></ul>
+  </div>
+</section>
+<!-- /CATALOG:DEPT -->
 <section class="band band--tight category-visit" aria-labelledby="category-visit-title">
   <div class="wrap category-visit__inner">
     <div>
@@ -422,7 +504,7 @@
       <p>Note the size, material and any unusually narrow openings before you call or visit. For replacement items, bring the original or a photo so the team can check what fits.</p>
     </div>
     <div>
-      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 10 AM to 9 PM.</p>
+      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 9 AM to 9 PM.</p>
       <div class="ctas">
         <a class="btn" href="tel:+18166002166">Call 816-600-2166</a>
         <a class="btn-ghost" href="visit.html">Store hours &amp; directions</a>
@@ -447,7 +529,7 @@
     <div>
       <img class="footer__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -455,11 +537,11 @@
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
       <div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div>
     </div>
   </div>
@@ -470,6 +552,7 @@
   </div>
 </footer>
 <script src="js/smoke.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=5" defer></script>
+<script src="js/search.js?v=2" defer></script>
 </body>
 </html>

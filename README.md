@@ -41,3 +41,26 @@ Static site (HTML + CSS + vanilla JS). Upload the folder as-is to any host (Netl
 - Links between articles to posts that are not yet published render as plain text automatically.
 - Front matter keys: `title, description, category (news|vapes|glass|rolling|accessories|guides), date, image_query, image_fallback, image_file, image_alt, keywords, ask, takeaways, faq (Q | A), sources (Label | URL)`.
 - In Google Search Console, submit both `sitemap.xml` and `sitemap-blog.xml`.
+
+## Product catalog
+
+The 112-product catalog is generated from `catalog-src/products.csv` and the photos in `assets/img/product-images/`.
+
+```
+python3 catalog-src/build.py            # rebuild after editing the CSV
+python3 catalog-src/build.py --images   # also re-encode every photo
+```
+
+It writes:
+- `products/{slug}.html`: one page per product.
+- `assets/img/products/`: optimised WebP and JPG photos at 1000 px and 480 px.
+- The `<!-- CATALOG:… -->` blocks in `catalog.html`, `index.html` and the six department pages.
+- `sitemap-products.xml`, which is already listed in `robots.txt`.
+
+To add a product:
+1. Add a row to the CSV, with its photo filename in *Local Image File*, then rebuild.
+2. Short names, brands and variants for messy rows are overridden in `catalog-src/data.py` (`NAME`, `BRAND`, `VARIANT`). The category-to-department mapping is in `CAT_DEPT`.
+
+Filters (search, department, category, brand, verified details, price listed, sort) run in `js/catalog.js`. They are saved in the URL, so links like `catalog.html?cat=cigars#browse` or `catalog.html?brand=raw` work.
+
+The original photos in `assets/img/product-images/` are only the source for the build. The site uses `assets/img/products/`.

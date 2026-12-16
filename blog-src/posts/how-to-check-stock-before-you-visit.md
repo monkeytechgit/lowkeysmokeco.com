@@ -17,7 +17,7 @@ takeaways:
 - For parts, send or describe the photo and measurements.
 faq:
 - Why doesn’t your website show stock? | We do not sell online, and products change frequently due to supply and regulation. The phone is more accurate.
-- What hours can I call? | During store hours, every day from 10 AM to 9 PM.
+- What hours can I call? | During store hours, every day from 9 AM to 9 PM.
 - Can I send a message instead? | Yes — use the contact form, and include the product details.
 ---
 Product availability in smoke shops changes faster than ever. Tariffs, enforcement and new regulations mean brands come and go, sizes change and some products leave shelves entirely. Here is how to make sure the trip is worth it.
@@ -35,7 +35,7 @@ The [catalog](../catalog.html) shows the kinds of products we carry. It is not l
 ## How to ask
 
 ### By phone (fastest)
-Call **816-600-2166** during store hours, **every day 10 AM–9 PM**.
+Call **816-600-2166** during store hours, **every day 9 AM–9 PM**.
 
 ### By message
 Use the [contact form](../contact.html). Include the details below.

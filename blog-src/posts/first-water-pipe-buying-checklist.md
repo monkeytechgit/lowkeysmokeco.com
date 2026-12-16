@@ -70,4 +70,4 @@ Where will it live? Do you need a padded bag or case? See [how to protect your g
 
 ## Ask to see it up close
 
-At LowKey Smoke Co., glass lives in display cases. Ask the team to take out a few pieces so you can compare weight, joint and base side by side. 602 Rte 291, Lee’s Summit — open every day 10 AM–9 PM. Browse [glassware](../glassware.html) or call 816-600-2166. Adults 21+.
+At LowKey Smoke Co., glass lives in display cases. Ask the team to take out a few pieces so you can compare weight, joint and base side by side. 602 Rte 291, Lee’s Summit — open every day 9 AM–9 PM. Browse [glassware](../glassware.html) or call 816-600-2166. Adults 21+.

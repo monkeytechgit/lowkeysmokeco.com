@@ -11,7 +11,7 @@ keywords: smoke shop Lee's Summit, vape shop Lee's Summit, LowKey Smoke Co, head
 ask: Question before my first visit
 takeaways:
 - LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO 64086.
-- Open every day, 10 AM to 9 PM. Call 816-600-2166.
+- Open every day, 9 AM to 9 PM. Call 816-600-2166.
 - We carry vape products, glassware, smoking accessories, rolling essentials, lighters and other merchandise.
 - Adults 21+ only; bring a valid photo ID. No online sales — in-store only.
 faq:
@@ -31,7 +31,7 @@ We are on Route 291, easy to reach from downtown Lee’s Summit, I-470 and the s
 
 ## When we are open
 
-**Every day, 10 AM to 9 PM.** Weekends and weekdays, same hours.
+**Every day, 9 AM to 9 PM.** Weekends and weekdays, same hours.
 
 ## What we carry
 

@@ -53,4 +53,4 @@ Cold weather does not cancel heat rules. Do not warm a device on a heater, radia
 
 ## Still not hitting?
 
-Work through [disposable vape not hitting? 8 fixes](disposable-vape-not-hitting-fixes.html), or bring your device to LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 10 AM–9 PM. Adults 21+.
+Work through [disposable vape not hitting? 8 fixes](disposable-vape-not-hitting-fixes.html), or bring your device to LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit. Open every day, 9 AM–9 PM. Adults 21+.

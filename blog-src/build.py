@@ -253,7 +253,7 @@ STORE_NODE = {
     "geo": {"@type": "GeoCoordinates", "latitude": 38.9233, "longitude": -94.3616},
     "openingHoursSpecification": {"@type": "OpeningHoursSpecification",
         "dayOfWeek": ["https://schema.org/" + d for d in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]],
-        "opens": "10:00", "closes": "21:00"},
+        "opens": "09:00", "closes": "21:00"},
     "sameAs": ["https://www.instagram.com/lowkeysmokeco/", "https://www.facebook.com/profile.php?id=61596208957145"],
 }
 
@@ -294,9 +294,9 @@ def head(title, desc, canonical, image, image_alt, jsonld, og_type="website", ex
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=2">
-<link rel="stylesheet" href="../css/blog.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css?v=6">
+<link rel="stylesheet" href="../css/blog.css?v=3">
 <script type="application/ld+json">
 {json.dumps(jsonld, indent=2, ensure_ascii=False)}
 </script>
@@ -306,7 +306,7 @@ def head(title, desc, canonical, image, image_alt, jsonld, og_type="website", ex
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="../assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -321,7 +321,7 @@ def head(title, desc, canonical, image, image_alt, jsonld, og_type="website", ex
 <header class="nav" id="nav">
   <a href="../index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="../assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="../catalog.html">Catalog</a><a href="index.html" aria-current="true">Blog</a><a href="../about.html">About</a><a href="../visit.html">Visit</a><a href="../contact.html">Contact</a>
+    <a href="../catalog.html">Catalog</a><a href="index.html" aria-current="true">Blog</a><a href="../about.html">About</a><a href="../visit.html">Visit</a><a href="../contact.html">Contact</a><a href="../reviews.html">Reviews</a>
     <div class="nav__mobile-extra">{SOCIAL}<a class="mono" href="tel:{PHONE_TEL}">{PHONE}</a></div>
   </nav>
   <div class="nav__right">{SOCIAL}<a class="nav__call mono" href="tel:{PHONE_TEL}">{PHONE}</a></div>
@@ -337,7 +337,7 @@ FOOT = f"""</main>
     <div>
       <img class="footer__logo" src="../assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -345,11 +345,11 @@ FOOT = f"""</main>
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:{PHONE_TEL}">{PHONE}</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:{PHONE_TEL}">{PHONE}</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="../index.html">Home</a></li><li><a href="../catalog.html">Catalog</a></li><li><a href="index.html">Blog</a></li><li><a href="../about.html">About</a></li><li><a href="../visit.html">Visit</a></li><li><a href="../contact.html">Contact</a></li></ul>
+      <ul><li><a href="../index.html">Home</a></li><li><a href="../catalog.html">Catalog</a></li><li><a href="index.html">Blog</a></li><li><a href="../reviews.html">Reviews</a></li><li><a href="../about.html">About</a></li><li><a href="../visit.html">Visit</a></li><li><a href="../contact.html">Contact</a></li></ul>
       {SOCIAL}
     </div>
   </div>
@@ -360,7 +360,8 @@ FOOT = f"""</main>
   </div>
 </footer>
 <script src="../js/smoke.js" defer></script>
-<script src="../js/main.js?v=3" defer></script>
+<script src="../js/main.js?v=5" defer></script>
+<script src="../js/search.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -424,29 +425,27 @@ def card(p, h="h3"):
 
 def cta_inline(p):
     page, label, topic = SHOP[p["category"]]
-    ask = urllib.parse.quote(p.get("ask") or f"Question about {topic} (from the article: {p['title']})")
     return f"""<aside class="post-cta-inline" aria-label="Ask LowKey Smoke Co.">
-  <p class="mono">// Ask before you drive over</p>
-  <p class="post-cta-inline__text">Want to know what is on the shelf today at our Lee’s Summit store? Call or send a question and the team will check for you.</p>
-  <div class="ctas"><a class="btn" href="tel:{PHONE_TEL}">Call {PHONE} <i>↗</i></a><a class="btn-ghost" href="../contact.html?ask={ask}#contactForm">Ask about availability</a></div>
+  <p class="mono">Ask before you drive over</p>
+  <p class="post-cta-inline__text">Want to know what is on the shelf today at our Lee’s Summit store? Give us a call and the team will check for you.</p>
+  <div class="ctas"><a class="btn" href="tel:{PHONE_TEL}">Call {PHONE} <i>↗</i></a><a class="btn-ghost" href="../visit.html">Get directions →</a></div>
 </aside>"""
 
 
 def cta_end(p):
     page, label, topic = SHOP[p["category"]]
-    ask = urllib.parse.quote(p.get("ask") or f"Question about {topic} (from the article: {p['title']})")
     return f"""<section class="band band--tight post-cta" aria-labelledby="cta-title">
   <canvas class="smoke" data-density=".7" data-center=".5" data-glow=".45" data-seed="7" aria-hidden="true"></canvas>
   <div class="wrap post-cta__inner">
     <div>
-      <p class="mono">// LowKey Smoke Co. · Lee’s Summit, MO</p>
+      <p class="mono">LowKey Smoke Co. · Lee’s Summit, MO</p>
       <h2 class="h2" id="cta-title">See it <em>in person</em></h2>
-      <p class="post-cta__lead">We are at 602 Rte 291 in Lee’s Summit, open every day from 10 AM to 9 PM. Ask the team to compare options side by side, check fit and compatibility, or confirm what is in stock before you make the trip. Adults 21+ only — bring a valid ID.</p>
+      <p class="post-cta__lead">We are at 602 Rte 291 in Lee’s Summit, open every day from 9 AM to 9 PM. Ask the team to compare options side by side, check fit and compatibility, or confirm what is in stock before you make the trip. Adults 21+ only — bring a valid ID.</p>
     </div>
     <div class="post-cta__actions">
       <a class="btn" href="{esc(MAPS)}" target="_blank" rel="noopener">Get directions <i>↗</i></a>
       <a class="btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE}</a>
-      <a class="btn-ghost" href="../contact.html?ask={ask}#contactForm">Send a question</a>
+      <a class="btn-ghost" href="../visit.html">Plan your visit →</a>
       <a class="btn-ghost" href="../{page}">{esc(label)}</a>
     </div>
   </div>
@@ -526,18 +525,18 @@ def build_post(p, related):
              {"@context": "https://schema.org", "@graph": graph}, "article", extra)
     toc_html = ""
     if len(toc) >= 3:
-        toc_html = '<nav class="post-toc" aria-label="In this article"><p class="mono">// In this article</p><ol>' + \
+        toc_html = '<nav class="post-toc" aria-label="In this article"><p class="mono">In this article</p><ol>' + \
                    "".join(f'<li><a href="#{i}">{inline(t)}</a></li>' for i, t in toc) + "</ol></nav>"
     take_html = ""
     if takeaways:
-        take_html = '<aside class="post-takeaways"><p class="mono">// Quick take</p><ul>' + "".join(f"<li>{inline(t)}</li>" for t in takeaways) + "</ul></aside>"
+        take_html = '<aside class="post-takeaways"><p class="mono">Quick take</p><ul>' + "".join(f"<li>{inline(t)}</li>" for t in takeaways) + "</ul></aside>"
     faq_html = ""
     if faqs:
         faq_html = '<section class="post-faq" aria-labelledby="faq-title"><h2 id="faq-title">Frequently asked questions</h2>' + \
                    "".join(f"<details><summary>{inline(q)}</summary><p>{inline(a)}</p></details>" for q, a in faqs) + "</section>"
     src_html = ""
     if sources:
-        src_html = '<section class="post-sources" aria-labelledby="src-title"><h2 id="src-title" class="mono">// Sources</h2><ol>' + \
+        src_html = '<section class="post-sources" aria-labelledby="src-title"><h2 id="src-title" class="mono">Sources</h2><ol>' + \
                    "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in sources) + \
                    f"</ol><p>Last reviewed {fmt_date(dt.date.fromisoformat(p.get('updated') or p['date']))}. Laws and enforcement change quickly — check the official source before relying on any date or rule.</p></section>"
     rel_html = "".join(card(r) for r in related)
@@ -570,9 +569,9 @@ def build_post(p, related):
     <aside class="post-side">
       {toc_html}
       <div class="post-side__box">
-        <p class="mono">// Visit LowKey</p>
-        <p><strong>602 Rte 291</strong><br>Lee’s Summit, MO 64086<br>Open daily · 10 AM–9 PM</p>
-        <p class="mono status" data-open-status>Open every day · 10 AM–9 PM</p>
+        <p class="mono">Visit LowKey</p>
+        <p><strong>602 Rte 291</strong><br>Lee’s Summit, MO 64086<br>Open daily · 9 AM–9 PM</p>
+        <p class="mono status" data-open-status>Open every day · 9 AM–9 PM</p>
         <div class="post-side__btns"><a class="btn" href="tel:{PHONE_TEL}">Call {PHONE}</a><a class="btn-ghost" href="{esc(MAPS)}" target="_blank" rel="noopener">Directions</a><a class="btn-ghost" href="../{page}">{esc(label)}</a></div>
       </div>
     </aside>
@@ -633,7 +632,7 @@ def build_listing(posts, cat=None):
   <a href="{f['slug']}.html" class="post-feature__link">
     {picture(f, 'post-feature__img')}
     <div class="post-feature__body">
-      <p class="mono">// Latest · {esc(CATS[f['category']][0])} · <time datetime="{f['date']}">{fmt_date(f['date_obj'])}</time></p>
+      <p class="mono">Latest · {esc(CATS[f['category']][0])} · <time datetime="{f['date']}">{fmt_date(f['date_obj'])}</time></p>
       <h2 class="post-feature__title">{esc(f['title'])}</h2>
       <p>{esc(f['description'])}</p>
       <span class="btn">Read the article <i>↗</i></span>
@@ -659,14 +658,14 @@ def build_listing(posts, cat=None):
 <section class="band band--tight post-cta" aria-labelledby="cta-title">
   <div class="wrap post-cta__inner">
     <div>
-      <p class="mono">// Questions about a product?</p>
+      <p class="mono">Questions about a product?</p>
       <h2 class="h2" id="cta-title">Ask the <em>team</em></h2>
-      <p class="post-cta__lead">We do not sell online, but we are happy to check what is in stock at 602 Rte 291 in Lee’s Summit. Open daily, 10 AM–9 PM. Adults 21+.</p>
+      <p class="post-cta__lead">We do not sell online, but we are happy to check what is in stock at 602 Rte 291 in Lee’s Summit. Open daily, 9 AM–9 PM. Adults 21+.</p>
     </div>
     <div class="post-cta__actions">
       <a class="btn" href="tel:{PHONE_TEL}">Call {PHONE} <i>↗</i></a>
       <a class="btn-ghost" href="{esc(MAPS)}" target="_blank" rel="noopener">Get directions</a>
-      <a class="btn-ghost" href="../contact.html#contactForm">Send a question</a>
+      <a class="btn-ghost" href="../visit.html">Plan your visit →</a>
     </div>
   </div>
 </section>

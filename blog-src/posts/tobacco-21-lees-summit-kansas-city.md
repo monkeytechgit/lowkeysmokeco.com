@@ -57,4 +57,4 @@ We check ID for every sale because it is the law and because it protects the sto
 
 ## Visiting from nearby?
 
-LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, open every day from 10 AM to 9 PM, and serves customers from Blue Springs, Independence, Raytown, Greenwood and greater Kansas City. Bring your ID, and call ahead at 816-600-2166 if you are looking for something specific.
+LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, open every day from 9 AM to 9 PM, and serves customers from Blue Springs, Independence, Raytown, Greenwood and greater Kansas City. Bring your ID, and call ahead at 816-600-2166 if you are looking for something specific.

@@ -54,4 +54,4 @@ Our website is a catalog, not a store. Selling in person means we can **check ID
 
 1. **Call first** at 816-600-2166 and ask what is in stock.
 2. **Send a question** through our contact form with the exact device or product name.
-3. **Stop by** 602 Rte 291 in Lee’s Summit, open every day from 10 AM to 9 PM. Bring your ID.
+3. **Stop by** 602 Rte 291 in Lee’s Summit, open every day from 9 AM to 9 PM. Bring your ID.

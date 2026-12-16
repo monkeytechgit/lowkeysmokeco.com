@@ -67,4 +67,4 @@ Need a lighter at 2 AM? Go for it. For anything that needs to fit, work or last,
 
 ## Visit LowKey
 
-602 Rte 291, Lee’s Summit — open every day 10 AM–9 PM. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+.
+602 Rte 291, Lee’s Summit — open every day 9 AM–9 PM. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+.

@@ -34,8 +34,9 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/catalog.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +80,7 @@
           "https://schema.org/Saturday",
           "https://schema.org/Sunday"
         ],
-        "opens": "10:00",
+        "opens": "09:00",
         "closes": "21:00"
       },
       "sameAs": [
@@ -354,7 +355,7 @@
 <div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageDesc" data-nosnippet hidden>
   <div class="age__panel">
     <img class="age__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132">
-    <p class="mono">// Age verification</p>
+    <p class="mono">Age verification</p>
     <h2 id="ageTitle">Are you 21 or older?</h2>
     <p id="ageDesc">You must be 21+ to enter LowKey Smoke Co. Please confirm your age to continue.</p>
     <div class="age__actions">
@@ -369,7 +370,7 @@
 <header class="nav" id="nav">
   <a href="index.html" class="nav__logo" aria-label="LowKey Smoke Co. — home"><img src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132"></a>
   <nav class="nav__links" id="navLinks" aria-label="Main">
-    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a>
+    <a href="catalog.html" aria-current="true">Catalog</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="visit.html">Visit</a><a href="contact.html">Contact</a><a href="reviews.html">Reviews</a>
     <div class="nav__mobile-extra"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="mono" href="tel:+18166002166">816-600-2166</a></div>
   </nav>
   <div class="nav__right"><div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div><a class="nav__call mono" href="tel:+18166002166">816-600-2166</a></div>
@@ -380,8 +381,8 @@
   <canvas class="smoke" data-density=".9" data-center=".55" data-glow=".5" data-seed="46" aria-hidden="true"></canvas>
   <div class="phero__photo">
     <picture>
-      <source type="image/webp" srcset="assets/img/cat-other.webp">
-      <img src="assets/img/cat-other.jpg" width="610" height="710" alt="Display case with other merchandise at LowKey Smoke Co. in Lee’s Summit" fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="assets/img/categories/other-merchandise.webp">
+      <img src="assets/img/categories/other-merchandise.jpg" width="1200" height="1500" alt="Mushroom gummies, kratom and pet CBD products at LowKey Smoke Co." fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="phero__inner wrap">
@@ -415,6 +416,423 @@
   </div>
 </section>
 
+<!-- CATALOG:DEPT -->
+<section class="band band--tight" id="in-store-products" aria-labelledby="dept-products-title">
+  <div class="wrap">
+    <div class="pdp-rel__head"><div><p class="mono" style="color:var(--gold);margin-bottom:14px">Spotted in store · December 2026</p><h2 class="h2 category-heading" id="dept-products-title">Other Merchandise <em>in stock</em></h2></div><a class="btn-ghost" href="catalog.html?dept=other-merchandise#browse">Filter all 51 →</a></div>
+    <ul class="cchips" aria-label="Categories in Other Merchandise"><li><a href="catalog.html?cat=cbd-and-hemp#browse">CBD &amp; Hemp <span class="mono">8</span></a></li><li><a href="catalog.html?cat=detox-and-synthetic-urine#browse">Detox &amp; Synthetic Urine <span class="mono">4</span></a></li><li><a href="catalog.html?cat=edibles-and-mushroom-products#browse">Edibles &amp; Mushroom Products <span class="mono">6</span></a></li><li><a href="catalog.html?cat=kratom-and-botanicals#browse">Kratom &amp; Botanicals <span class="mono">19</span></a></li><li><a href="catalog.html?cat=novelty-and-seasonal#browse">Novelty &amp; Seasonal <span class="mono">9</span></a></li><li><a href="catalog.html?cat=pet-cbd#browse">Pet CBD <span class="mono">5</span></a></li></ul>
+    <ul class="pcards"><li class="pcard" data-n="3" data-name="healing nation cbd bath bomb — calm lavender" data-brand="healing-nation" data-brand-name="healing nation" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation cbd bath bomb calm lavender healing nation calm lavender cbd hemp other merchandise lk 003 a single lavender scented cbd bath bomb in healing nation s four scent bath bomb line each made with 150 mg of hemp derived cbd epsom salt and olive oil it is sold individually and as part of the line s four scent set rose lavender oat honey passion">
+  <a class="pcard__link" href="products/healing-nation-cbd-bath-bomb-calm-lavender.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-cbd-bath-bomb-calm-lavender-sm.webp"><img src="assets/img/products/healing-nation-cbd-bath-bomb-calm-lavender-sm.jpg" width="480" height="480" alt="Healing Nation CBD Bath Bomb — Calm Lavender" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#003</span></span>
+    <h3 class="pcard__name">Healing Nation CBD Bath Bomb — Calm Lavender</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Calm · Lavender</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="4" data-name="healing nation cbd bath bomb — intimacy rose" data-brand="healing-nation" data-brand-name="healing nation" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation cbd bath bomb intimacy rose healing nation intimacy rose cbd hemp other merchandise lk 004 a single cbd bath bomb with a sweet rose scent and real rose petals made with 150 mg of hemp derived cbd epsom salt and olive oil it tints the water a gentle pink as it dissolves and is for external use only">
+  <a class="pcard__link" href="products/healing-nation-cbd-bath-bomb-intimacy-rose.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-cbd-bath-bomb-intimacy-rose-sm.webp"><img src="assets/img/products/healing-nation-cbd-bath-bomb-intimacy-rose-sm.jpg" width="480" height="480" alt="Healing Nation CBD Bath Bomb — Intimacy Rose" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#004</span></span>
+    <h3 class="pcard__name">Healing Nation CBD Bath Bomb — Intimacy Rose</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Intimacy · Rose</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="5" data-name="healing nation cbd bath bomb — passion" data-brand="healing-nation" data-brand-name="healing nation" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation cbd bath bomb passion healing nation passion floral cbd hemp other merchandise lk 005 a floral cbd bath bomb made with 150 mg of hemp derived cbd epsom salt and olive oil with real dried rose petals pressed into the bomb the retailer describes a deep red and blue swirl in the water and a lush floral bouquet scent it is for external use only">
+  <a class="pcard__link" href="products/healing-nation-cbd-bath-bomb-passion.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-cbd-bath-bomb-passion-sm.webp"><img src="assets/img/products/healing-nation-cbd-bath-bomb-passion-sm.jpg" width="290" height="260" alt="Healing Nation CBD Bath Bomb — Passion" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#005</span></span>
+    <h3 class="pcard__name">Healing Nation CBD Bath Bomb — Passion</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Passion · Floral</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="6" data-name="healing nation cbd bath bomb — soothing oat &amp; honey" data-brand="healing-nation" data-brand-name="healing nation" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation cbd bath bomb soothing oat honey healing nation soothing oat honey cbd hemp other merchandise lk 006 a single cbd bath bomb with a warm oat and honey scent real oatmeal and olive oil made with 150 mg of hemp derived cbd it turns the water a soft amber as it fizzes and is for external use only">
+  <a class="pcard__link" href="products/healing-nation-cbd-bath-bomb-soothing-oat-honey.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-cbd-bath-bomb-soothing-oat-honey-sm.webp"><img src="assets/img/products/healing-nation-cbd-bath-bomb-soothing-oat-honey-sm.jpg" width="240" height="260" alt="Healing Nation CBD Bath Bomb — Soothing Oat &amp; Honey" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#006</span></span>
+    <h3 class="pcard__name">Healing Nation CBD Bath Bomb — Soothing Oat &amp; Honey</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Soothing · Oat &amp; Honey</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="7" data-name="just cbd gel" data-brand="just-cbd" data-brand-name="just cbd" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="0" data-price="" data-search="just cbd gel just cbd cbd hemp other merchandise lk 007 our shelf shows a small just cbd canister labeled gel on the bottom shelf of the cbd case next to the just cbd oil box">
+  <a class="pcard__link" href="products/just-cbd-gel.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/just-cbd-gel-sm.webp"><img src="assets/img/products/just-cbd-gel-sm.jpg" width="480" height="480" alt="Just CBD Gel" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#007</span></span>
+    <h3 class="pcard__name">Just CBD Gel</h3>
+    <span class="pcard__brand">Just CBD</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="8" data-name="just cbd oil — full spectrum" data-brand="just-cbd" data-brand-name="just cbd" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="just cbd oil full spectrum just cbd cbd hemp other merchandise lk 008 justcbd s full spectrum cbd oil tincture made from full spectrum hemp extract and taken by dropper under the tongue or added to food and drinks">
+  <a class="pcard__link" href="products/just-cbd-oil-full-spectrum.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/just-cbd-oil-full-spectrum-sm.webp"><img src="assets/img/products/just-cbd-oil-full-spectrum-sm.jpg" width="386" height="386" alt="Just CBD Oil — Full Spectrum" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#008</span></span>
+    <h3 class="pcard__name">Just CBD Oil — Full Spectrum</h3>
+    <span class="pcard__brand">Just CBD</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="9" data-name="just hemp artisan hemp soap — citrus" data-brand="just-hemp" data-brand-name="just hemp" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="0" data-price="" data-search="just hemp artisan hemp soap citrus just hemp cbd hemp other merchandise lk 009 our shelf shows a solid soap bar in a molded textured case with a paper sleeve reading just hemp and citrus described on the sleeve as an artisan hemp soap">
+  <a class="pcard__link" href="products/just-hemp-soap-citrus.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/just-hemp-soap-citrus-sm.webp"><img src="assets/img/products/just-hemp-soap-citrus-sm.jpg" width="480" height="480" alt="Just Hemp Artisan Hemp Soap — Citrus" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#009</span></span>
+    <h3 class="pcard__name">Just Hemp Artisan Hemp Soap — Citrus</h3>
+    <span class="pcard__brand">Just Hemp</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="10" data-name="organabus cbg tincture" data-brand="organabus" data-brand-name="organabus" data-cat="cbd-and-hemp" data-dept="other-merchandise" data-verified="1" data-price="" data-search="organabus cbg tincture organabus cbd hemp other merchandise lk 010 a 1000 mg cbg tincture made with cbg and mct oil sold by the new mexico based hemp cbd brand organabus cbg is a non intoxicating hemp derived cannabinoid the tincture is taken under the tongue or stirred into a drink">
+  <a class="pcard__link" href="products/organabus-cbg-tincture.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/organabus-cbg-tincture-sm.webp"><img src="assets/img/products/organabus-cbg-tincture-sm.jpg" width="320" height="480" alt="Organabus CBG Tincture" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>CBD &amp; Hemp</span><span>#010</span></span>
+    <h3 class="pcard__name">Organabus CBG Tincture</h3>
+    <span class="pcard__brand">Organabus</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="29" data-name="monkey flask" data-brand="serious-monkey-bizzness" data-brand-name="serious monkey bizzness" data-cat="detox-and-synthetic-urine" data-dept="other-merchandise" data-verified="1" data-price="" data-search="monkey flask serious monkey bizzness detox synthetic urine other merchandise lk 029 a flask of imitation urine with a safety sealed flip top cap designed for easy concealment and proper heating for up to 8 hours per the manufacturer the kit includes one self adhesive heat pad a temperature strip and detailed instructions the manufacturer states novelty urine should not be used for illegal purposes">
+  <a class="pcard__link" href="products/monkey-flask.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/monkey-flask-sm.webp"><img src="assets/img/products/monkey-flask-sm.jpg" width="480" height="480" alt="Monkey Flask by Serious Monkey Bizzness" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Detox &amp; Synthetic Urine</span><span>#029</span></span>
+    <h3 class="pcard__name">Monkey Flask</h3>
+    <span class="pcard__brand">Serious Monkey Bizzness</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="30" data-name="monkey whizz" data-brand="serious-monkey-bizzness" data-brand-name="serious monkey bizzness" data-cat="detox-and-synthetic-urine" data-dept="other-merchandise" data-verified="1" data-price="" data-search="monkey whizz serious monkey bizzness detox synthetic urine other merchandise lk 030 an imitation urine substitution device that comes ready to use out of the box per the manufacturer it includes over 3 5 oz of imitation urine attached to an adjustable 100 cotton elastic belt plus two organic heat pads a temperature strip and instructions the manufacturer states novelty urine should not be used for illegal purposes">
+  <a class="pcard__link" href="products/monkey-whizz.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/monkey-whizz-sm.webp"><img src="assets/img/products/monkey-whizz-sm.jpg" width="399" height="480" alt="Monkey Whizz by Serious Monkey Bizzness" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Detox &amp; Synthetic Urine</span><span>#030</span></span>
+    <h3 class="pcard__name">Monkey Whizz</h3>
+    <span class="pcard__brand">Serious Monkey Bizzness</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="31" data-name="quick fix plus synthetic urine kit" data-brand="quick-fix" data-brand-name="quick fix" data-cat="detox-and-synthetic-urine" data-dept="other-merchandise" data-verified="1" data-price="" data-search="quick fix plus synthetic urine kit quick fix plus kit detox synthetic urine other merchandise lk 031 a premixed synthetic urine kit from spectrum labs described by the manufacturer as matching real human urine in ph specific gravity urea and creatinine levels the official product page states the plus kit is a 3 oz bottle kit trusted for over 25 years with batch verification available">
+  <a class="pcard__link" href="products/quick-fix-plus.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/quick-fix-plus-sm.webp"><img src="assets/img/products/quick-fix-plus-sm.jpg" width="480" height="480" alt="Quick Fix Plus Synthetic Urine Kit" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Detox &amp; Synthetic Urine</span><span>#031</span></span>
+    <h3 class="pcard__name">Quick Fix Plus Synthetic Urine Kit</h3>
+    <span class="pcard__brand">Quick Fix</span><span class="pcard__variant">Plus kit</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="32" data-name="upass" data-brand="upass" data-brand-name="upass" data-cat="detox-and-synthetic-urine" data-dept="other-merchandise" data-verified="0" data-price="" data-search="upass upass detox synthetic urine other merchandise lk 032 a boxed product labeled upass with toxin free printed on the front is visible under the quick fix display">
+  <a class="pcard__link" href="products/upass.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/upass-sm.webp"><img src="assets/img/products/upass-sm.jpg" width="480" height="480" alt="UPass" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Detox &amp; Synthetic Urine</span><span>#032</span></span>
+    <h3 class="pcard__name">UPass</h3>
+    <span class="pcard__brand">UPass</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="33" data-name="disco cereal crunch mushroom chocolate" data-brand="disco" data-brand-name="disco" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="disco cereal crunch mushroom chocolate disco cereal crunch edibles mushroom products other merchandise lk 033 the cereal crunch flavor of the disco mushroom chocolate bar combining smooth chocolate with crispy cereal inclusions it is sold in the same 15g bar format as the rest of the disco chocolate line">
+  <a class="pcard__link" href="products/disco-cereal-crunch-chocolate.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/disco-cereal-crunch-chocolate-sm.webp"><img src="assets/img/products/disco-cereal-crunch-chocolate-sm.jpg" width="371" height="480" alt="Disco Cereal Crunch Mushroom Chocolate" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#033</span></span>
+    <h3 class="pcard__name">Disco Cereal Crunch Mushroom Chocolate</h3>
+    <span class="pcard__brand">Disco</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="34" data-name="disco mushroom chocolate bars" data-brand="disco" data-brand-name="disco" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="disco mushroom chocolate bars disco assorted flavors edibles mushroom products other merchandise lk 034 mushroom chocolate bars labeled 15 000mg on the front of the display boxes retailer listings describe the same 15g format as a bar split into 15 pieces of 1g each">
+  <a class="pcard__link" href="products/disco-mushroom-chocolate-bars.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/disco-mushroom-chocolate-bars-sm.webp"><img src="assets/img/products/disco-mushroom-chocolate-bars-sm.jpg" width="480" height="480" alt="Disco Mushroom Chocolate Bars" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#034</span></span>
+    <h3 class="pcard__name">Disco Mushroom Chocolate Bars</h3>
+    <span class="pcard__brand">Disco</span><span class="pcard__variant">Assorted flavors</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="35" data-name="disco twice the trip gummies — raspberry x kiwi" data-brand="disco" data-brand-name="disco" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="disco twice the trip gummies raspberry x kiwi disco raspberry x kiwi edibles mushroom products other merchandise lk 035 dual flavor mushroom gummies in a raspberry x kiwi pairing from the twice the trip line each gummy combines two fruit flavors in one piece in a resealable pack">
+  <a class="pcard__link" href="products/disco-twice-trip-gummies-raspberry-kiwi.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/disco-twice-trip-gummies-raspberry-kiwi-sm.webp"><img src="assets/img/products/disco-twice-trip-gummies-raspberry-kiwi-sm.jpg" width="480" height="480" alt="Disco Twice the Trip Gummies — Raspberry x Kiwi" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#035</span></span>
+    <h3 class="pcard__name">Disco Twice the Trip Gummies — Raspberry x Kiwi</h3>
+    <span class="pcard__brand">Disco</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="36" data-name="disco twice the trip gummies — key lime x blue razz" data-brand="disco" data-brand-name="disco" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="disco twice the trip gummies key lime x blue razz disco key lime x blue razz edibles mushroom products other merchandise lk 036 dual flavor mushroom gummies in a key lime x blue razz pairing from the twice the trip line each gummy combines the two fruit flavors in one piece in a resealable pack">
+  <a class="pcard__link" href="products/disco-twice-trip-gummies-key-lime-blue-razz.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/disco-twice-trip-gummies-key-lime-blue-razz-sm.webp"><img src="assets/img/products/disco-twice-trip-gummies-key-lime-blue-razz-sm.jpg" width="480" height="480" alt="Disco Twice the Trip Gummies — Key Lime x Blue Razz" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#036</span></span>
+    <h3 class="pcard__name">Disco Twice the Trip Gummies — Key Lime x Blue Razz</h3>
+    <span class="pcard__brand">Disco</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="37" data-name="disco twice the trip gummies — mango x melon" data-brand="disco" data-brand-name="disco" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="disco twice the trip gummies mango x melon disco mango x melon edibles mushroom products other merchandise lk 037 dual flavor mushroom gummies in a mango x melon pairing from the twice the trip line each gummy combines the two fruit flavors in one piece in a resealable pack">
+  <a class="pcard__link" href="products/disco-twice-trip-gummies-mango-melon.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/disco-twice-trip-gummies-mango-melon-sm.webp"><img src="assets/img/products/disco-twice-trip-gummies-mango-melon-sm.jpg" width="480" height="480" alt="Disco Twice the Trip Gummies — Mango x Melon" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#037</span></span>
+    <h3 class="pcard__name">Disco Twice the Trip Gummies — Mango x Melon</h3>
+    <span class="pcard__brand">Disco</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="38" data-name="sacred journey mushroom gummies" data-brand="sacred-journey" data-brand-name="sacred journey" data-cat="edibles-and-mushroom-products" data-dept="other-merchandise" data-verified="1" data-price="" data-search="sacred journey mushroom gummies sacred journey edibles mushroom products other merchandise lk 038 fruit flavored mushroom gummies sold under the sacred journey name the brand s own store and retailer listings describe a microdose mushroom gummy made with mushroom extract sold in a resealable pouch">
+  <a class="pcard__link" href="products/sacred-journey-gummies.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/sacred-journey-gummies-sm.webp"><img src="assets/img/products/sacred-journey-gummies-sm.jpg" width="480" height="480" alt="Sacred Journey Mushroom Gummies" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Edibles &amp; Mushroom Products</span><span>#038</span></span>
+    <h3 class="pcard__name">Sacred Journey Mushroom Gummies</h3>
+    <span class="pcard__brand">Sacred Journey</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="54" data-name="blend indoblend botanical tablets — berry" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets berry blend kratom botanicals other merchandise lk 054 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract berry is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-berry.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-berry-sm.webp"><img src="assets/img/products/blend-indoblend-berry-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Berry" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#054</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Berry</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="55" data-name="blend indoblend botanical tablets — blue razz" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets blue razz blend kratom botanicals other merchandise lk 055 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract blue razz is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-blue-razz.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-blue-razz-sm.webp"><img src="assets/img/products/blend-indoblend-blue-razz-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Blue Razz" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#055</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Blue Razz</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="56" data-name="blend indoblend botanical tablets — green apple" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets green apple blend kratom botanicals other merchandise lk 056 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract green apple is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-green-apple.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-green-apple-sm.webp"><img src="assets/img/products/blend-indoblend-green-apple-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Green Apple" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#056</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Green Apple</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="57" data-name="blend indoblend botanical tablets — peach" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets peach blend kratom botanicals other merchandise lk 057 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract peach is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-peach.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-peach-sm.webp"><img src="assets/img/products/blend-indoblend-peach-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Peach" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#057</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Peach</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="58" data-name="blend indoblend botanical tablets — strawberry" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets strawberry blend kratom botanicals other merchandise lk 058 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract strawberry is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-strawberry.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-strawberry-sm.webp"><img src="assets/img/products/blend-indoblend-strawberry-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Strawberry" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#058</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Strawberry</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="59" data-name="blend indoblend botanical tablets — watermelon" data-brand="blend" data-brand-name="blend" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blend indoblend botanical tablets watermelon blend kratom botanicals other merchandise lk 059 flavored chewable botanical extract tablets built around the proprietary indoblend alkaloid complex which features uncaria tomentosa cat s claw extract watermelon is one of the six fruit flavors confirmed for this product matching the six flavor boxes in store">
+  <a class="pcard__link" href="products/blend-indoblend-watermelon.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blend-indoblend-watermelon-sm.webp"><img src="assets/img/products/blend-indoblend-watermelon-sm.jpg" width="480" height="480" alt="Blend IndoBlend Botanical Tablets — Watermelon" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#059</span></span>
+    <h3 class="pcard__name">Blend IndoBlend Botanical Tablets — Watermelon</h3>
+    <span class="pcard__brand">Blend</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="60" data-name="buzzin with the homiez botanical tablets — grape crush" data-brand="buzzin-x-homiez" data-brand-name="buzzin × homiez" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="buzzin with the homiez botanical tablets grape crush buzzin homiez kratom botanicals other merchandise lk 060 a kratom free botanical tablet collaboration between buzzers and homiez made by exo club each chewable tablet contains cat s claw uncaria tomentosa extract and grape crush is one of its three launch flavors">
+  <a class="pcard__link" href="products/buzzin-homiez-grape-crush.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/buzzin-homiez-grape-crush-sm.webp"><img src="assets/img/products/buzzin-homiez-grape-crush-sm.jpg" width="480" height="480" alt="Buzzin with the Homiez Botanical Tablets — Grape Crush by Buzzin × Homiez" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#060</span></span>
+    <h3 class="pcard__name">Buzzin with the Homiez Botanical Tablets — Grape Crush</h3>
+    <span class="pcard__brand">Buzzin × Homiez</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="61" data-name="buzzin with the homiez botanical tablets — melon madness" data-brand="buzzin-x-homiez" data-brand-name="buzzin × homiez" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="buzzin with the homiez botanical tablets melon madness buzzin homiez kratom botanicals other merchandise lk 061 a kratom free botanical tablet collaboration between buzzers and homiez made by exo club each chewable tablet contains cat s claw uncaria tomentosa extract and melon madness is one of its three launch flavors">
+  <a class="pcard__link" href="products/buzzin-homiez-melon-madness.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/buzzin-homiez-melon-madness-sm.webp"><img src="assets/img/products/buzzin-homiez-melon-madness-sm.jpg" width="480" height="480" alt="Buzzin with the Homiez Botanical Tablets — Melon Madness by Buzzin × Homiez" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#061</span></span>
+    <h3 class="pcard__name">Buzzin with the Homiez Botanical Tablets — Melon Madness</h3>
+    <span class="pcard__brand">Buzzin × Homiez</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="62" data-name="buzzin with the homiez botanical tablets — razzle berry" data-brand="buzzin-x-homiez" data-brand-name="buzzin × homiez" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="buzzin with the homiez botanical tablets razzle berry buzzin homiez kratom botanicals other merchandise lk 062 a kratom free botanical tablet collaboration between buzzers and homiez made by exo club each chewable tablet contains cat s claw uncaria tomentosa extract and razzle berry is one of its three launch flavors">
+  <a class="pcard__link" href="products/buzzin-homiez-razzle-berry.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/buzzin-homiez-razzle-berry-sm.webp"><img src="assets/img/products/buzzin-homiez-razzle-berry-sm.jpg" width="480" height="480" alt="Buzzin with the Homiez Botanical Tablets — Razzle Berry by Buzzin × Homiez" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#062</span></span>
+    <h3 class="pcard__name">Buzzin with the Homiez Botanical Tablets — Razzle Berry</h3>
+    <span class="pcard__brand">Buzzin × Homiez</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="63" data-name="feel free classic tonic" data-brand="feel-free-botanic-tonics" data-brand-name="feel free (botanic tonics)" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="feel free classic tonic feel free botanic tonics classic kratom botanicals other merchandise lk 063 botanic tonics original feel good tonic crafted with noble kava root and natural kratom leaf the official page describes it as designed for a state of chilled energy and states the products can be habit forming and are for adults 21 only it is sold in 2 oz bottles with one serving being half a bottle">
+  <a class="pcard__link" href="products/feel-free-classic-tonic.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/feel-free-classic-tonic-sm.webp"><img src="assets/img/products/feel-free-classic-tonic-sm.jpg" width="320" height="480" alt="feel free CLASSIC Tonic" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#063</span></span>
+    <h3 class="pcard__name">feel free CLASSIC Tonic</h3>
+    <span class="pcard__brand">feel free (Botanic Tonics)</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="64" data-name="krave kratom capsules" data-brand="krave" data-brand-name="krave" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="krave kratom capsules krave kratom botanicals other merchandise lk 064 krave sells kratom leaf powder pre portioned into gelatin capsules in a range of named strains as well as powders concentrates and shots retailer listings for the capsule line state the ingredient is mitragyna speciosa leaf with gelatin capsule shells">
+  <a class="pcard__link" href="products/krave-kratom-capsules.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/krave-kratom-capsules-sm.webp"><img src="assets/img/products/krave-kratom-capsules-sm.jpg" width="386" height="386" alt="Krave Kratom Capsules" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#064</span></span>
+    <h3 class="pcard__name">Krave Kratom Capsules</h3>
+    <span class="pcard__brand">Krave</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="65" data-name="mmelt wonder blend tablets — rocket bomb pop" data-brand="mmelt-botanicals" data-brand-name="mmelt botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="mmelt wonder blend tablets rocket bomb pop mmelt botanicals kratom botanicals other merchandise lk 065 flavored chewable tablets built around a proprietary wonder blend containing uncaria tomentosa cat s claw extract each tablet is 200mg and is labeled as four servings rocket bomb pop is one of the five flavors confirmed by retailer listings">
+  <a class="pcard__link" href="products/mmelt-wonder-blend-rocket-bomb-pop.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/mmelt-wonder-blend-rocket-bomb-pop-sm.webp"><img src="assets/img/products/mmelt-wonder-blend-rocket-bomb-pop-sm.jpg" width="480" height="480" alt="mmelt Wonder Blend Tablets — Rocket Bomb Pop by mmelt Botanicals" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#065</span></span>
+    <h3 class="pcard__name">mmelt Wonder Blend Tablets — Rocket Bomb Pop</h3>
+    <span class="pcard__brand">mmelt Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="66" data-name="mmelt wonder blend tablets — sour rainbow" data-brand="mmelt-botanicals" data-brand-name="mmelt botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="mmelt wonder blend tablets sour rainbow mmelt botanicals kratom botanicals other merchandise lk 066 flavored chewable tablets built around a proprietary wonder blend containing uncaria tomentosa cat s claw extract each tablet is 200mg and is labeled as four servings the sour rainbow flavor is one of the five flavors confirmed by retailer listings">
+  <a class="pcard__link" href="products/mmelt-wonder-blend-sour-rainbow.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/mmelt-wonder-blend-sour-rainbow-sm.webp"><img src="assets/img/products/mmelt-wonder-blend-sour-rainbow-sm.jpg" width="480" height="480" alt="mmelt Wonder Blend Tablets — Sour Rainbow by mmelt Botanicals" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#066</span></span>
+    <h3 class="pcard__name">mmelt Wonder Blend Tablets — Sour Rainbow</h3>
+    <span class="pcard__brand">mmelt Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="67" data-name="script botanicals paradise blend tablets — berry punch" data-brand="script-botanicals" data-brand-name="script botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="script botanicals paradise blend tablets berry punch script botanicals kratom botanicals other merchandise lk 067 chewable botanical tablets made with uncaria tomentosa cat s claw extract marketed as the paradise blend retailer listings confirm the berry punch flavor 100mg of cat s claw extract per tablet and that the product contains no 7 oh">
+  <a class="pcard__link" href="products/script-paradise-berry-punch.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/script-paradise-berry-punch-sm.webp"><img src="assets/img/products/script-paradise-berry-punch-sm.jpg" width="480" height="480" alt="Script Botanicals Paradise Blend Tablets — Berry Punch" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#067</span></span>
+    <h3 class="pcard__name">Script Botanicals Paradise Blend Tablets — Berry Punch</h3>
+    <span class="pcard__brand">Script Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="68" data-name="script botanicals paradise blend tablets — bomb pop" data-brand="script-botanicals" data-brand-name="script botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="script botanicals paradise blend tablets bomb pop script botanicals kratom botanicals other merchandise lk 068 chewable cat s claw uncaria tomentosa extract tablets in the paradise blend line in the bomb pop flavor the flavor is confirmed in the flavor lists of multiple retailer listings for this exact product line">
+  <a class="pcard__link" href="products/script-paradise-bomb-pop.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/script-paradise-bomb-pop-sm.webp"><img src="assets/img/products/script-paradise-bomb-pop-sm.jpg" width="480" height="480" alt="Script Botanicals Paradise Blend Tablets — Bomb Pop" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#068</span></span>
+    <h3 class="pcard__name">Script Botanicals Paradise Blend Tablets — Bomb Pop</h3>
+    <span class="pcard__brand">Script Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="69" data-name="script botanicals paradise blend tablets — peach sherbet" data-brand="script-botanicals" data-brand-name="script botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="script botanicals paradise blend tablets peach sherbet script botanicals kratom botanicals other merchandise lk 069 chewable cat s claw uncaria tomentosa extract tablets in the paradise blend line in the peach sherbet flavor the flavor is confirmed in the flavor lists of multiple retailer listings for this exact product line">
+  <a class="pcard__link" href="products/script-paradise-peach-sherbet.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/script-paradise-peach-sherbet-sm.webp"><img src="assets/img/products/script-paradise-peach-sherbet-sm.jpg" width="480" height="480" alt="Script Botanicals Paradise Blend Tablets — Peach Sherbet" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#069</span></span>
+    <h3 class="pcard__name">Script Botanicals Paradise Blend Tablets — Peach Sherbet</h3>
+    <span class="pcard__brand">Script Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="70" data-name="script botanicals paradise blend tablets — sour apple" data-brand="script-botanicals" data-brand-name="script botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="script botanicals paradise blend tablets sour apple script botanicals kratom botanicals other merchandise lk 070 chewable cat s claw uncaria tomentosa extract tablets in the paradise blend line in the sour apple flavor the flavor is confirmed in the flavor lists of multiple retailer listings for this exact product line">
+  <a class="pcard__link" href="products/script-paradise-sour-apple.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/script-paradise-sour-apple-sm.webp"><img src="assets/img/products/script-paradise-sour-apple-sm.jpg" width="480" height="480" alt="Script Botanicals Paradise Blend Tablets — Sour Apple" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#070</span></span>
+    <h3 class="pcard__name">Script Botanicals Paradise Blend Tablets — Sour Apple</h3>
+    <span class="pcard__brand">Script Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="71" data-name="script botanicals paradise blend tablets — sweet citrus" data-brand="script-botanicals" data-brand-name="script botanicals" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="1" data-price="" data-search="script botanicals paradise blend tablets sweet citrus script botanicals kratom botanicals other merchandise lk 071 chewable cat s claw uncaria tomentosa extract tablets in the paradise blend line in the sweet citrus flavor the flavor is confirmed in the flavor lists of multiple retailer listings for this exact product line">
+  <a class="pcard__link" href="products/script-paradise-sweet-citrus.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/script-paradise-sweet-citrus-sm.webp"><img src="assets/img/products/script-paradise-sweet-citrus-sm.jpg" width="480" height="480" alt="Script Botanicals Paradise Blend Tablets — Sweet Citrus" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#071</span></span>
+    <h3 class="pcard__name">Script Botanicals Paradise Blend Tablets — Sweet Citrus</h3>
+    <span class="pcard__brand">Script Botanicals</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="72" data-name="white borneo kratom" data-brand="unbranded" data-brand-name="zzz" data-cat="kratom-and-botanicals" data-dept="other-merchandise" data-verified="0" data-price="" data-search="white borneo kratom kratom botanicals other merchandise lk 072 a large white resealable style bag on the shelf behind the ooze display printed white borneo in blue with a palm tree graphic and white borneo repeated at the bottom a blue badge at the top right reads 1000">
+  <a class="pcard__link" href="products/white-borneo-kratom.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/white-borneo-kratom-sm.webp"><img src="assets/img/products/white-borneo-kratom-sm.jpg" width="480" height="480" alt="White Borneo Kratom" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Kratom &amp; Botanicals</span><span>#072</span></span>
+    <h3 class="pcard__name">White Borneo Kratom</h3>
+    <span class="pcard__brand">Assorted</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="78" data-name="backwoods skateboard deck" data-brand="backwoods" data-brand-name="backwoods" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="0" data-price="" data-search="backwoods skateboard deck backwoods black white graphic novelty seasonal other merchandise lk 078 a skateboard deck carrying backwoods branding and a black and white graphic hanging wrapped on the wall behind the zippo counter">
+  <a class="pcard__link" href="products/backwoods-skateboard-deck.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/backwoods-skateboard-deck-sm.webp"><img src="assets/img/products/backwoods-skateboard-deck-sm.jpg" width="179" height="480" alt="Backwoods Skateboard Deck" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#078</span></span>
+    <h3 class="pcard__name">Backwoods Skateboard Deck</h3>
+    <span class="pcard__brand">Backwoods</span><span class="pcard__variant">Black &amp; white graphic</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="79" data-name="blazy susan inflatable cone" data-brand="blazy-susan" data-brand-name="blazy susan" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="1" data-price="" data-search="blazy susan inflatable cone blazy susan purple novelty seasonal other merchandise lk 079 a large inflatable cone designed by blazy susan as a playful display and party decoration it is sold in 2 ft and 4 ft sizes in the brand s signature pink or purple colors the purple example in store is used as an in store display piece above the wraps shelf">
+  <a class="pcard__link" href="products/blazy-susan-inflatable-cone.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/blazy-susan-inflatable-cone-sm.webp"><img src="assets/img/products/blazy-susan-inflatable-cone-sm.jpg" width="480" height="480" alt="Blazy Susan Inflatable Cone" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#079</span></span>
+    <h3 class="pcard__name">Blazy Susan Inflatable Cone</h3>
+    <span class="pcard__brand">Blazy Susan</span><span class="pcard__variant">Purple</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="80" data-name="bongzilla beer bong" data-brand="bongzilla" data-brand-name="bongzilla" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="1" data-price="" data-search="bongzilla beer bong bongzilla 6 tube pole mounted novelty seasonal other merchandise lk 080 a free standing pole mounted beer bong with a large funnel feeding multiple drinking tubes with on off valves so one to six people can drink at the same time the pole lowers for filling and raises the funnel to about six feet so gravity does the work unused tubes can be plugged">
+  <a class="pcard__link" href="products/bongzilla-beer-bong.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/bongzilla-beer-bong-sm.webp"><img src="assets/img/products/bongzilla-beer-bong-sm.jpg" width="457" height="480" alt="Bongzilla Beer Bong" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#080</span></span>
+    <h3 class="pcard__name">Bongzilla Beer Bong</h3>
+    <span class="pcard__brand">Bongzilla</span><span class="pcard__variant">6-tube pole mounted</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="81" data-name="christmas squishy toys" data-brand="unbranded" data-brand-name="zzz" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="0" data-price="" data-search="christmas squishy toys assorted holiday figures novelty seasonal other merchandise lk 081 a red counter display of soft squeeze christmas squishy toys in assorted holiday figures with individually wrapped toys in the display tray and large boxed snowman squishies in front of it">
+  <a class="pcard__link" href="products/christmas-squishy-toys.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/christmas-squishy-toys-sm.webp"><img src="assets/img/products/christmas-squishy-toys-sm.jpg" width="480" height="480" alt="Christmas Squishy Toys" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#081</span></span>
+    <h3 class="pcard__name">Christmas Squishy Toys</h3>
+    <span class="pcard__brand">Assorted</span><span class="pcard__variant">Assorted holiday figures</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="82" data-name="cochiba" data-brand="cochiba" data-brand-name="cochiba" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="0" data-price="" data-search="cochiba cochiba novelty seasonal other merchandise lk 082 small black boxes printed cochiba stacked in the display case below the ooze twist display">
+  <a class="pcard__link" href="products/cochiba.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/cochiba-sm.webp"><img src="assets/img/products/cochiba-sm.jpg" width="380" height="380" alt="COCHIBA" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#082</span></span>
+    <h3 class="pcard__name">COCHIBA</h3>
+    <span class="pcard__brand">COCHIBA</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="83" data-name="decompression rotate ball" data-brand="unbranded" data-brand-name="zzz" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="0" data-price="" data-search="decompression rotate ball novelty seasonal other merchandise lk 083 a counter display of boxed rotating fidget balls with a header card showing a hand holding a purple ball that opens rotates">
+  <a class="pcard__link" href="products/decompression-rotate-ball.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/decompression-rotate-ball-sm.webp"><img src="assets/img/products/decompression-rotate-ball-sm.jpg" width="480" height="480" alt="Decompression Rotate Ball" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#083</span></span>
+    <h3 class="pcard__name">Decompression Rotate Ball</h3>
+    <span class="pcard__brand">Assorted</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span></span>
+  </a>
+</li><li class="pcard" data-n="84" data-name="needoh press-doh" data-brand="needoh" data-brand-name="needoh" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="1" data-price="" data-search="needoh press doh needoh color changing novelty seasonal other merchandise lk 084 press doh is schylling s color changing needoh sensory squish its black and white pattern bursts into a kaleidoscope of color with every squeeze then returns to its original shape the dough filled ball is a fidget toy intended to promote focus and centering">
+  <a class="pcard__link" href="products/needoh-press-doh.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/needoh-press-doh-sm.webp"><img src="assets/img/products/needoh-press-doh-sm.jpg" width="480" height="480" alt="NeeDoh Press-Doh" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#084</span></span>
+    <h3 class="pcard__name">NeeDoh Press-Doh</h3>
+    <span class="pcard__brand">NeeDoh</span><span class="pcard__variant">Color-changing</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="85" data-name="raw cone novelty pillow" data-brand="raw" data-brand-name="raw" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="1" data-price="" data-search="raw cone novelty pillow raw giant cone novelty seasonal other merchandise lk 085 an oversized novelty pillow shaped like a pre rolled raw cone sold as official raw gear retailer listings describe it as a giant joint cushion for a couch lounge or smoke area it has a washable zippered cover">
+  <a class="pcard__link" href="products/raw-cone-novelty-pillow.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/raw-cone-novelty-pillow-sm.webp"><img src="assets/img/products/raw-cone-novelty-pillow-sm.jpg" width="480" height="480" alt="RAW Cone Novelty Pillow" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#085</span></span>
+    <h3 class="pcard__name">RAW Cone Novelty Pillow</h3>
+    <span class="pcard__brand">RAW</span><span class="pcard__variant">Giant cone</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="86" data-name="takis crisps" data-brand="takis" data-brand-name="takis" data-cat="novelty-and-seasonal" data-dept="other-merchandise" data-verified="1" data-price="" data-search="takis crisps takis novelty seasonal other merchandise lk 086 stackable potato crisps sold in a resealable purple canister stocked on the snack shelf of the shop retail listings describe takis crisps canisters as a 5 5 oz sharing size can of crunchy stackable crisps">
+  <a class="pcard__link" href="products/takis-crisps.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/takis-crisps-sm.webp"><img src="assets/img/products/takis-crisps-sm.jpg" width="480" height="480" alt="Takis Crisps" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Novelty &amp; Seasonal</span><span>#086</span></span>
+    <h3 class="pcard__name">Takis Crisps</h3>
+    <span class="pcard__brand">Takis</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="87" data-name="daily pet co. hip &amp; joint chews +" data-brand="daily-pet-co" data-brand-name="daily pet co." data-cat="pet-cbd" data-dept="other-merchandise" data-verified="1" data-price="" data-search="daily pet co hip joint chews daily pet co with cbd cbg pet cbd other merchandise lk 087 hickory smoke flavored soft chews for dogs that combine joint support ingredients with full spectrum hemp oil containing naturally occurring cbd and cbg they are formulated to support mobility flexibility and joint function and are made in the usa">
+  <a class="pcard__link" href="products/daily-pet-co-hip-joint-chews.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/daily-pet-co-hip-joint-chews-sm.webp"><img src="assets/img/products/daily-pet-co-hip-joint-chews-sm.jpg" width="447" height="480" alt="Daily Pet Co. Hip &amp; Joint Chews +" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Pet CBD</span><span>#087</span></span>
+    <h3 class="pcard__name">Daily Pet Co. Hip &amp; Joint Chews +</h3>
+    <span class="pcard__brand">Daily Pet Co.</span><span class="pcard__variant">With CBD + CBG</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="88" data-name="healing nation dog treats" data-brand="healing-nation" data-brand-name="healing nation" data-cat="pet-cbd" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation dog treats healing nation assorted flavors pet cbd other merchandise lk 088 cbd dog treats in clear jars with white screw lids each jar showing a different dog breed portrait">
+  <a class="pcard__link" href="products/healing-nation-dog-treats.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-dog-treats-sm.webp"><img src="assets/img/products/healing-nation-dog-treats-sm.jpg" width="480" height="480" alt="Healing Nation Dog Treats" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Pet CBD</span><span>#088</span></span>
+    <h3 class="pcard__name">Healing Nation Dog Treats</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Assorted flavors</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="89" data-name="healing nation kitty treats" data-brand="healing-nation" data-brand-name="healing nation" data-cat="pet-cbd" data-dept="other-merchandise" data-verified="1" data-price="" data-search="healing nation kitty treats healing nation cat treats pet cbd other merchandise lk 089 cbd cat treats in a clear jar with a white screw lid from healing nation s pet treat line">
+  <a class="pcard__link" href="products/healing-nation-kitty-treats.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/healing-nation-kitty-treats-sm.webp"><img src="assets/img/products/healing-nation-kitty-treats-sm.jpg" width="480" height="480" alt="Healing Nation Kitty Treats" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Pet CBD</span><span>#089</span></span>
+    <h3 class="pcard__name">Healing Nation Kitty Treats</h3>
+    <span class="pcard__brand">Healing Nation</span><span class="pcard__variant">Cat treats</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="90" data-name="honest paws well organic cbd bites" data-brand="honest-paws" data-brand-name="honest paws" data-cat="pet-cbd" data-dept="other-merchandise" data-verified="1" data-price="" data-search="honest paws well organic cbd bites honest paws creamy coconut pet cbd other merchandise lk 090 crunchy cbd bites for dogs made with usda organic us grown hemp oil and organic coconut flakes for a creamy coconut flavor the well formula is positioned for daily wellness and immune support and the bites are third party lab tested">
+  <a class="pcard__link" href="products/honest-paws-well-cbd-bites.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/honest-paws-well-cbd-bites-sm.webp"><img src="assets/img/products/honest-paws-well-cbd-bites-sm.jpg" width="480" height="480" alt="Honest Paws Well Organic CBD Bites" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Pet CBD</span><span>#090</span></span>
+    <h3 class="pcard__name">Honest Paws Well Organic CBD Bites</h3>
+    <span class="pcard__brand">Honest Paws</span><span class="pcard__variant">Creamy Coconut</span>
+    <span class="pcard__foot"><span class="pcard__ask">Ask in store</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li><li class="pcard" data-n="91" data-name="organabus healthy doggie cbd dog biscuits" data-brand="organabus" data-brand-name="organabus" data-cat="pet-cbd" data-dept="other-merchandise" data-verified="1" data-price="29.99" data-search="organabus healthy doggie cbd dog biscuits organabus pumpkin pet cbd other merchandise lk 091 pumpkin flavored cbd dog biscuits from new mexico based organabus sold as pre measured biscuits so each biscuit delivers a consistent amount of cbd the tub in store carries a store price tag of 29 99 matching the 29 99 price reported for a bag of twenty biscuits in a published product review">
+  <a class="pcard__link" href="products/organabus-healthy-doggie-biscuits.html">
+    <span class="pcard__media"><picture><source type="image/webp" srcset="assets/img/products/organabus-healthy-doggie-biscuits-sm.webp"><img src="assets/img/products/organabus-healthy-doggie-biscuits-sm.jpg" width="320" height="480" alt="Organabus Healthy Doggie CBD Dog Biscuits" loading="lazy" decoding="async"></picture></span>
+    <span class="pcard__meta mono"><span>Pet CBD</span><span>#091</span></span>
+    <h3 class="pcard__name">Organabus Healthy Doggie CBD Dog Biscuits</h3>
+    <span class="pcard__brand">Organabus</span><span class="pcard__variant">Pumpkin</span>
+    <span class="pcard__foot"><span class="pcard__price">$29.99</span><span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span></span>
+  </a>
+</li></ul>
+  </div>
+</section>
+<!-- /CATALOG:DEPT -->
 <section class="band band--tight category-visit" aria-labelledby="category-visit-title">
   <div class="wrap category-visit__inner">
     <div>
@@ -422,7 +840,7 @@
       <p>Have the item name and a photo of the packaging ready if you are looking for something specific. Call the store for current selection and pricing.</p>
     </div>
     <div>
-      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 10 AM to 9 PM.</p>
+      <p>LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit, MO. Open daily, 9 AM to 9 PM.</p>
       <div class="ctas">
         <a class="btn" href="tel:+18166002166">Call 816-600-2166</a>
         <a class="btn-ghost" href="visit.html">Store hours &amp; directions</a>
@@ -447,7 +865,7 @@
     <div>
       <img class="footer__logo" src="assets/logo-sm.png" alt="LowKey Smoke Co." width="197" height="132" loading="lazy">
       <p class="footer__tag">Your Vibe. Your Style. Your Spot.</p>
-      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 10 AM–9 PM</p>
+      <p class="mono status" data-open-status style="margin-top:18px">Open every day · 9 AM–9 PM</p>
     </div>
     <div>
       <h3 class="mono">Visit</h3>
@@ -455,11 +873,11 @@
     </div>
     <div>
       <h3 class="mono">Hours &amp; phone</h3>
-      <ul><li>Every day</li><li>10 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
+      <ul><li>Every day</li><li>9 AM – 9 PM</li><li><a href="tel:+18166002166">816-600-2166</a></li></ul>
     </div>
     <div>
       <h3 class="mono">Explore</h3>
-      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html">Contact</a></li></ul>
       <div class="social"><a href="https://www.instagram.com/lowkeysmokeco/" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596208957145" target="_blank" rel="noopener" aria-label="LowKey Smoke Co. on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a></div>
     </div>
   </div>
@@ -470,6 +888,7 @@
   </div>
 </footer>
 <script src="js/smoke.js" defer></script>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=5" defer></script>
+<script src="js/search.js?v=2" defer></script>
 </body>
 </html>

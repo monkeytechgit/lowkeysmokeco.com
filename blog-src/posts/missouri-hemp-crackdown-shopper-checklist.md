@@ -56,4 +56,4 @@ A compliant Missouri smoke shop still has a lot to offer: [vape products](../vap
 
 ## Our commitment
 
-LowKey Smoke Co. follows federal and Missouri law, sells only to adults 21+, and will tell you straight if something is no longer available. Questions? Call 816-600-2166 or visit us at 602 Rte 291 in Lee’s Summit, open daily 10 AM–9 PM.
+LowKey Smoke Co. follows federal and Missouri law, sells only to adults 21+, and will tell you straight if something is no longer available. Questions? Call 816-600-2166 or visit us at 602 Rte 291 in Lee’s Summit, open daily 9 AM–9 PM.

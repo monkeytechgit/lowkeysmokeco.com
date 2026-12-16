@@ -10,7 +10,7 @@ keywords: smoke shop near Blue Springs, vape shop Blue Springs MO, head shop nea
 ask: Question from Blue Springs before visiting
 takeaways:
 - LowKey Smoke Co. is at 602 Rte 291 in Lee’s Summit — a short drive for many Blue Springs shoppers.
-- Open every day, 10 AM to 9 PM.
+- Open every day, 9 AM to 9 PM.
 - Call 816-600-2166 to check stock before you make the trip.
 - Adults 21+ with valid photo ID.
 faq:
@@ -24,7 +24,7 @@ Blue Springs and Lee’s Summit are neighbors, and plenty of our customers come 
 
 **LowKey Smoke Co.**
 602 Rte 291, Lee’s Summit, MO 64086
-**Open every day, 10 AM–9 PM**
+**Open every day, 9 AM–9 PM**
 
 For turn-by-turn directions from your location, use our [visit page](../visit.html) or open the address in your maps app.
 

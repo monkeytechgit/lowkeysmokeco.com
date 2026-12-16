@@ -63,4 +63,4 @@ A padded case protects glass and keeps everything together. See [protect your gl
 
 ## Build it in one stop
 
-LowKey Smoke Co. in Lee’s Summit carries every item on this list. Tell the team your budget and they will help you build a kit. 602 Rte 291 — open every day 10 AM–9 PM. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+.
+LowKey Smoke Co. in Lee’s Summit carries every item on this list. Tell the team your budget and they will help you build a kit. 602 Rte 291 — open every day 9 AM–9 PM. Call 816-600-2166 or browse the [catalog](../catalog.html). Adults 21+.
