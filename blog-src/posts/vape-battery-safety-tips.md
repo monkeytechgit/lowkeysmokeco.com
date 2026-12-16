@@ -1,5 +1,6 @@
 ---
 title: Vape Battery Safety: 12 Rules for Charging, Storing and Carrying
+seo_title: Vape Battery Safety: 12 Charging & Storage Rules | LowKey
 description: Lithium-ion batteries power every vape. Twelve practical rules — from chargers to pockets to hot cars — to keep your device and your home safe.
 category: vapes
 date: 2026-12-06

@@ -1,5 +1,6 @@
 ---
 title: Tobacco 21 in Lee’s Summit and the KC Metro: The Rules at the Counter
+seo_title: Tobacco 21 Rules in Lee's Summit & Kansas City | LowKey
 description: Why every smoke shop in Lee’s Summit checks ID for 21+, how federal Tobacco 21 and local ordinances fit together, and what ID you need to bring.
 category: news
 date: 2026-12-06

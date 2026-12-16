@@ -31,7 +31,7 @@
     return {
       el: el, n: +d.n, name: d.name, brand: d.brand, brandName: d.brandName, cat: d.cat,
       catName: (labels.cat[d.cat] || '').toLowerCase(), dept: d.dept, verified: d.verified === '1',
-      price: !!d.price, search: ' ' + d.search
+      search: ' ' + d.search
     };
   });
   var total = cards.length;
@@ -49,7 +49,6 @@
       cat: $$('input[name="cat"]:checked', form).map(function (i) { return i.value; }),
       brand: $$('input[name="brand"]:checked', form).map(function (i) { return i.value; }),
       verified: form.verified.checked,
-      price: form.price.checked,
       sort: sortSel.value
     };
   }
@@ -81,7 +80,6 @@
     if (!skip.cat && s.cat.length && s.cat.indexOf(c.cat) === -1) return false;
     if (!skip.brand && s.brand.length && s.brand.indexOf(c.brand) === -1) return false;
     if (!skip.verified && s.verified && !c.verified) return false;
-    if (!skip.price && s.price && !c.price) return false;
     return true;
   }
 
@@ -90,8 +88,7 @@
     az: function (a, b) { return a.name.localeCompare(b.name) || a.n - b.n; },
     za: function (a, b) { return b.name.localeCompare(a.name) || a.n - b.n; },
     brand: function (a, b) { return a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name); },
-    cat: function (a, b) { return a.catName.localeCompare(b.catName) || a.name.localeCompare(b.name); },
-    price: function (a, b) { return (b.price - a.price) || a.n - b.n; }
+    cat: function (a, b) { return a.catName.localeCompare(b.catName) || a.name.localeCompare(b.name); }
   };
 
   /* ---------- render ---------- */
@@ -127,19 +124,17 @@
     });
 
     // Faceted counts (each facet ignores its own selection)
-    var cc = {}, bc = {}, dc = { '': 0 }, vc = 0, pc = 0;
+    var cc = {}, bc = {}, dc = { '': 0 }, vc = 0;
     cards.forEach(function (c) {
       if (matches(c, s, { cat: 1 })) cc[c.cat] = (cc[c.cat] || 0) + 1;
       if (matches(c, s, { brand: 1 })) bc[c.brand] = (bc[c.brand] || 0) + 1;
       if (matches(c, s, { dept: 1, cat: 1 })) { dc[c.dept] = (dc[c.dept] || 0) + 1; dc['']++; }
       if (matches(c, s, { verified: 1 }) && c.verified) vc++;
-      if (matches(c, s, { price: 1 }) && c.price) pc++;
     });
     $$('input[name="cat"]', form).forEach(function (i) { setCount('[data-count="' + i.value + '"]', cc[i.value] || 0, i.checked); });
     $$('input[name="brand"]', form).forEach(function (i) { setCount('[data-facet="brand"] [data-count="' + i.value + '"]', bc[i.value] || 0, i.checked); });
     $$('[data-count-dept]', form).forEach(function (b) { b.textContent = dc[b.getAttribute('data-count-dept')] || 0; });
     setCount('[data-count-flag="verified"]', vc, s.verified);
-    setCount('[data-count-flag="price"]', pc, s.price);
 
     // Result count, empty state
     $$('[data-result-count]').forEach(function (el) { el.textContent = shown; });
@@ -154,7 +149,6 @@
     s.cat.forEach(function (v) { pills.push(['cat', v, labels.cat[v]]); });
     s.brand.forEach(function (v) { pills.push(['brand', v, labels.brand[v]]); });
     if (s.verified) pills.push(['verified', '1', 'Verified details']);
-    if (s.price) pills.push(['price', '1', 'Price listed']);
     activeList.innerHTML = '';
     pills.forEach(function (p) {
       var li = document.createElement('li'), b = document.createElement('button');
@@ -177,7 +171,7 @@
   function clearOne(key, value) {
     if (key === 'q') form.q.value = '';
     else if (key === 'dept') form.querySelector('input[name="dept"][value=""]').checked = true;
-    else if (key === 'verified' || key === 'price') form[key].checked = false;
+    else if (key === 'verified') form[key].checked = false;
     else {
       var cb = form.querySelector('input[name="' + key + '"][value="' + value + '"]');
       if (cb) cb.checked = false;
@@ -196,7 +190,6 @@
     if (s.cat.length) p.set('cat', s.cat.join(','));
     if (s.brand.length) p.set('brand', s.brand.join(','));
     if (s.verified) p.set('verified', '1');
-    if (s.price) p.set('price', '1');
     if (s.sort !== 'featured') p.set('sort', s.sort);
     var qs = p.toString();
     history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
@@ -218,7 +211,6 @@
     cats.forEach(function (v) { var cb = form.querySelector('input[name="cat"][value="' + v + '"]'); if (cb) cb.checked = true; });
     (p.get('brand') || '').split(',').filter(Boolean).forEach(function (v) { var cb = form.querySelector('input[name="brand"][value="' + v + '"]'); if (cb) cb.checked = true; });
     if (p.get('verified') === '1') form.verified.checked = true;
-    if (p.get('price') === '1') form.price.checked = true;
     if (p.get('sort') && SORTS[p.get('sort')]) sortSel.value = p.get('sort');
   }
 

@@ -1,5 +1,6 @@
 ---
 title: Disposable Vape Not Hitting? 8 Fixes to Try Before You Toss It
+seo_title: Disposable Vape Not Hitting? 8 Fixes | LowKey Smoke Co.
 description: Blinking light, no vapor, weak draw or gurgling? A step-by-step troubleshooting guide for disposable vapes — and when it is really empty.
 category: vapes
 date: 2026-12-18

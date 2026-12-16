@@ -1,5 +1,6 @@
 ---
 title: Why You Can’t Easily Buy Vapes Online: The PACT Act Explained
+seo_title: PACT Act: Why Vapes Aren't Sold Online | LowKey
 description: Since 2021, federal law treats vapes like cigarettes for shipping: registration, taxes, age verification at delivery and no USPS mail. Here is why most shops sell in person only.
 category: news
 date: 2026-12-06

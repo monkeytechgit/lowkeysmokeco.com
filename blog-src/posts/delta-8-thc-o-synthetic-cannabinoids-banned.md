@@ -1,5 +1,6 @@
 ---
 title: Delta-8, THC-O and Lab-Made Cannabinoids Lost Hemp Status Nov. 12
+seo_title: Delta-8 & THC-O Lose Hemp Status: What Changes | LowKey
 description: The first phase of the federal hemp rewrite removed synthetic and converted cannabinoids from the definition of hemp. What that covers, and why delta-8 was the main target.
 category: news
 date: 2026-12-06

@@ -1,5 +1,6 @@
 ---
 title: Smoke Shop vs. Head Shop vs. Vape Shop: What’s the Difference?
+seo_title: Smoke Shop vs. Head Shop vs. Vape Shop | LowKey
 description: The names overlap, but the focus differs. What each type of store usually sells, who it serves, and where LowKey Smoke Co. fits.
 category: guides
 date: 2027-02-24

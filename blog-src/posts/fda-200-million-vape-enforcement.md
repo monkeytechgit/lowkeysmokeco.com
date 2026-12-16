@@ -1,5 +1,6 @@
 ---
 title: $200 Million and “Seize and Destroy”: The Illegal Vape Crackdown
+seo_title: FDA's $200M Illegal Vape Crackdown, Explained | LowKey
 description: Congress directed $200 million in FY2026 to fight illegal vapes, and border officials can now destroy unauthorized shipments. What the crackdown means for disposables and shoppers.
 category: news
 date: 2026-12-06

@@ -24,6 +24,8 @@ from collections import Counter, OrderedDict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data import DEPTS, ROOT, load, slugify  # noqa: E402
+from seo import fit_desc, fit_title  # noqa: E402
+import links  # noqa: E402
 import images  # noqa: E402
 import reviews  # noqa: E402
 
@@ -32,7 +34,7 @@ PHONE, PHONE_TEL = "816-600-2166", "+18166002166"
 MAPS = "https://www.google.com/maps/dir/?api=1&destination=LowKey+Smoke+Co.%2C+602+Rte+291%2C+Lee%27s+Summit%2C+MO+64086"
 OUT = os.path.join(ROOT, "products")
 SPOTTED = "December 2026"
-CSS_V, JS_V, SEARCH_V = "5", "2", "2"
+CSS_V, JS_V, SEARCH_V = "6", "3", "3"
 NICOTINE = {"Vapes & E-Liquids", "Cigarillos & Wraps", "Cigars"}
 FEATURED = [44, 92, 108, 74, 1, 11, 22, 24, 97, 46]  # homepage picks (catalog #)
 
@@ -81,20 +83,19 @@ def first_sentence(s, limit=180):
 def meta_desc(p):
     lead = f"{p['name']}" + (f" ({p['variant']})" if p["variant"] and p["variant"].lower() not in p["name"].lower() else "")
     s = f"{lead} at LowKey Smoke Co. in Lee's Summit, MO. {first_sentence(p['desc'], 200)}"
-    s = re.sub(r"\s+", " ", s)
-    if len(s) > 158:
-        s = s[:157].rsplit(" ", 1)[0].rstrip(",;:—") + "…"
-    return s
+    if len(s) < 115:  # thin descriptions: add what a local searcher needs to know
+        s += f" {p['category']}, in store only. Call 816-600-2166 to check stock."
+    return fit_desc(s)
 
 
 def card(p, pre="", h="h3"):
     search = " ".join([p["name"], p["brand"], p["variant"], p["category"], p["dept_name"], p["sku"], p["desc"]]).lower()
     search = unicodedata.normalize("NFKD", search).encode("ascii", "ignore").decode()
     search = re.sub(r"[^a-z0-9]+", " ", search).strip()
-    price = f'<span class="pcard__price">${esc(p["price"])}</span>' if p["price"] else '<span class="pcard__ask">Ask in store</span>'
+    price = '<span class="pcard__ask">Ask in store</span>'
     badge = '<span class="pcard__badge" title="Product details verified against a brand or retailer listing">Verified</span>' if p["verified"] else ""
     sub = f'<span class="pcard__variant">{esc(p["variant"])}</span>' if p["variant"] and p["variant"].lower() not in p["name"].lower() else ""
-    return f"""<li class="pcard" data-n="{p['n']}" data-name="{esc(p['name'].lower())}" data-brand="{esc(p['brand_slug'])}" data-brand-name="{esc((p['brand'] or 'zzz').lower())}" data-cat="{p['cat_slug']}" data-dept="{p['dept']}" data-verified="{int(p['verified'])}" data-price="{esc(p['price'] or '')}" data-search="{esc(search)}">
+    return f"""<li class="pcard" data-n="{p['n']}" data-name="{esc(p['name'].lower())}" data-brand="{esc(p['brand_slug'])}" data-brand-name="{esc((p['brand'] or 'zzz').lower())}" data-cat="{p['cat_slug']}" data-dept="{p['dept']}" data-verified="{int(p['verified'])}" data-search="{esc(search)}">
   <a class="pcard__link" href="{pre}products/{p['slug']}.html">
     <span class="pcard__media">{picture(p, pre)}</span>
     <span class="pcard__meta mono"><span>{esc(p['category'])}</span><span>#{p['n']:03d}</span></span>
@@ -141,7 +142,7 @@ def head(title, desc, canonical, image, image_alt, jsonld, pre="", og_type="webs
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{pre}css/styles.css?v=6">
+<link rel="stylesheet" href="{pre}css/styles.css?v=7">
 <link rel="stylesheet" href="{pre}css/catalog.css?v={CSS_V}">
 <script type="application/ld+json">
 {json.dumps(jsonld, indent=2, ensure_ascii=False)}
@@ -235,10 +236,6 @@ def product_jsonld(p, url):
         prod["brand"] = {"@type": "Brand", "name": p["brand"].split(" (")[0]}
     if p["variant"]:
         prod["model"] = p["variant"]
-    if p["price"]:
-        prod["offers"] = {"@type": "Offer", "price": p["price"], "priceCurrency": "USD",
-                          "availability": "https://schema.org/InStoreOnly", "url": url,
-                          "seller": {"@id": BASE + "#store"}, "areaServed": "Lee's Summit, MO"}
     crumbs = [("Home", BASE), ("Catalog", BASE + "catalog.html"),
               (p["dept_name"], BASE + p["dept"] + ".html"), (p["name"], url)]
     return {"@context": "https://schema.org", "@graph": [
@@ -252,6 +249,18 @@ def product_jsonld(p, url):
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
     ]}
+
+
+POSTS = []  # published blog posts, filled in main()
+
+
+def guides_block(p, pre):
+    """Links from a product to the published blog guides that cover it (internal linking)."""
+    posts = links.related_posts(p, POSTS)
+    if not posts:
+        return ""
+    items = "".join(f'<li><a href="{pre}blog/{q["slug"]}.html">{esc(q["title"])}</a><span>{esc(fit_desc(q.get("description", ""), 120))}</span></li>' for q in posts)
+    return f'<div class="pdp-guides"><h3 class="pdp-h3">Guides &amp; how-tos</h3><ul>{items}</ul></div>'
 
 
 def build_product(p, prods, by_n):
@@ -273,11 +282,7 @@ def build_product(p, prods, by_n):
     facts["Catalog #"] = f'<span class="mono">{p["sku"]}</span>'
     dl = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts.items())
 
-    if p["price"]:
-        price = (f'<div class="pdp__price"><span class="pdp__amount">${esc(p["price"])}</span>'
-                 f'<span class="mono">Shelf price spotted {SPOTTED} · call to confirm</span></div>')
-    else:
-        price = '<div class="pdp__price"><span class="pdp__amount pdp__amount--ask">Price in store</span><span class="mono">Call or visit for current pricing</span></div>'
+    price = '<div class="pdp__price"><span class="pdp__amount pdp__amount--ask">Price in store</span><span class="mono">Call or visit for current pricing</span></div>'
 
     badges = ['<li class="is-ok">Verified product details</li>' if p["verified"] else '<li>Limited details · ask in store</li>',
               "<li>In-store only</li>", "<li>21+ with valid ID</li>"]
@@ -330,6 +335,7 @@ def build_product(p, prods, by_n):
       <p class="pdp-desc">{desc}</p>
       {chars_block}
       {''.join(warn)}
+      {guides_block(p, pre)}
       <p class="pdp-notes">{'<br>'.join(notes)}</p>
     </div>
     <aside class="pdp-side" aria-label="Visit LowKey Smoke Co.">
@@ -349,9 +355,9 @@ def build_product(p, prods, by_n):
   </div>
 </section>
 """
-    title = f"{p['name']} | {p['category']} in Lee's Summit | LowKey"
-    if len(title) > 70:
-        title = f"{p['name']} | LowKey Smoke Co."
+    n = p["name"]
+    title = fit_title(f"{n} | {p['category']} in Lee's Summit | LowKey", f"{n} in Lee's Summit | LowKey Smoke Co.",
+                      f"{n} in Lee's Summit | LowKey", f"{n} | LowKey Smoke Co.", f"{n} | LowKey", n)
     page = head(title, meta_desc(p), url, BASE + img_url(p) + ".jpg", p["name"], product_jsonld(p, url), pre, "product") + body + foot(pre)
     open(os.path.join(OUT, p["slug"] + ".html"), "w", encoding="utf-8").write(page)
 
@@ -381,12 +387,11 @@ def browser(prods):
     brand_items = [(k[0], k[1], c, "") for k, c in sorted(brands.items(), key=lambda kv: (kv[0][0] == "unbranded", kv[0][1].lower()))]
     cards = "\n".join(card(p) for p in prods)
     verified = sum(p["verified"] for p in prods)
-    priced = sum(bool(p["price"]) for p in prods)
     return f"""<!-- CATALOG:BROWSER -->
 <section class="cbrowse" id="browse" aria-labelledby="browse-title">
   <div class="cbrowse__head">
     <div><ol class="crumbs mono" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Catalog</li></ol>
-    <h1 class="cbrowse__title" id="browse-title">Product <em>catalog</em></h1></div>
+    <h1 class="cbrowse__title" id="browse-title">Product <em>catalog</em><span class="h1-sub">Smoke shop products in Lee's Summit, MO</span></h1></div>
     <p class="cbrowse__sub">Spotted on our shelves in {SPOTTED}. Stock changes — call to confirm.</p>
   </div>
   <div class="cbrowse__layout">
@@ -398,7 +403,6 @@ def browser(prods):
       <fieldset class="cf-group"><legend class="mono">Brand</legend><label class="cf-search cf-search--mini"><span class="sr-only">Find a brand</span><input type="search" id="cBrandFind" placeholder="Find a brand…" autocomplete="off"></label><ul class="cf-list cf-list--scroll" data-facet="brand">{"".join(f'<li data-label="{esc(l.lower())}"><label class="cf-check"><input type="checkbox" name="brand" value="{esc(v)}"><span class="cf-box" aria-hidden="true"></span><span class="cf-label">{esc(l)}</span><span class="cf-count mono" data-count="{esc(v)}">{c}</span></label></li>' for v, l, c, _ in brand_items)}</ul></fieldset>
       <fieldset class="cf-group"><legend class="mono">Details</legend><ul class="cf-list">
         <li><label class="cf-check"><input type="checkbox" name="verified" value="1"><span class="cf-box" aria-hidden="true"></span><span class="cf-label">Verified product details</span><span class="cf-count mono" data-count-flag="verified">{verified}</span></label></li>
-        <li><label class="cf-check"><input type="checkbox" name="price" value="1"><span class="cf-box" aria-hidden="true"></span><span class="cf-label">Shelf price listed</span><span class="cf-count mono" data-count-flag="price">{priced}</span></label></li>
       </ul></fieldset>
       <button class="cfilters__reset btn-ghost" type="reset" id="cReset">Clear all filters</button>
       <button class="btn cfilters__apply" type="button" id="cApply">Show <span data-result-count>{len(prods)}</span> products</button>
@@ -408,7 +412,7 @@ def browser(prods):
         <button class="ctoolbar__filters mono" type="button" id="cOpen" aria-controls="cFilters" aria-expanded="false">Filters <b id="cActiveCount" hidden></b></button>
         <p class="ctoolbar__count" id="cCount" aria-live="polite"><b data-result-count>{len(prods)}</b> of {len(prods)} products</p>
         <label class="ctoolbar__sort"><span class="mono">Sort</span><select id="cSort" name="sort" form="cFilters">
-          <option value="featured">Catalog order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="brand">Brand A–Z</option><option value="cat">Category</option><option value="price">Price listed first</option>
+          <option value="featured">Catalog order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="brand">Brand A–Z</option><option value="cat">Category</option>
         </select></label>
       </div>
       <ul class="cactive" id="cActive" aria-label="Active filters"></ul>
@@ -433,7 +437,7 @@ def replace_block(path, marker, block):
         return src
     src = pat.sub(lambda m: block, src)
     if "css/catalog.css" not in src:
-        src = src.replace('<link rel="stylesheet" href="css/styles.css?v=6">', f'<link rel="stylesheet" href="css/styles.css?v=6">\n<link rel="stylesheet" href="css/catalog.css?v={CSS_V}">', 1)
+        src = src.replace('<link rel="stylesheet" href="css/styles.css?v=7">', f'<link rel="stylesheet" href="css/styles.css?v=7">\n<link rel="stylesheet" href="css/catalog.css?v={CSS_V}">', 1)
     src = re.sub(r'css/catalog\.css\?v=\d+', f"css/catalog.css?v={CSS_V}", src)
     open(path, "w", encoding="utf-8").write(src)
     return src
@@ -476,6 +480,9 @@ def build_depts(prods):
     <ul class="pcards">{"".join(card(p) for p in items)}</ul>
   </div>
 </section>
+<script type="application/ld+json">
+{json.dumps({"@context": "https://schema.org", "@type": "ItemList", "@id": f"{BASE}{dept}.html#products", "name": f"{label} at LowKey Smoke Co., Lee's Summit", "numberOfItems": len(items), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}products/{p['slug']}.html", "name": p["name"], "image": BASE + img_url(p, True) + ".jpg"} for i, p in enumerate(items)]}, ensure_ascii=False)}
+</script>
 <!-- /CATALOG:DEPT -->"""
         replace_block(os.path.join(ROOT, f"{dept}.html"), "CATALOG:DEPT", block)
 
@@ -519,7 +526,7 @@ def build_search_data(prods):
                 words.append(w)
         items.append({"n": p["n"], "name": p["name"], "brand": p["brand"], "variant": p["variant"],
                       "cat": p["cat_slug"], "dept": p["dept"], "url": f"products/{p['slug']}.html",
-                      "img": img_url(p, True) + ".webp", "price": p["price"], "k": " ".join(words[:60])})
+                      "img": img_url(p, True) + ".webp", "k": " ".join(words[:60])})
     cats = OrderedDict()
     for p in sorted(prods, key=lambda p: (list(DEPTS).index(p["dept"]), p["category"])):
         c = cats.setdefault(p["cat_slug"], {"slug": p["cat_slug"], "name": p["category"], "dept": p["dept"], "count": 0})
@@ -572,7 +579,7 @@ def build_reviews():
   <div class="wrap">
     <ol class="crumbs mono" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Reviews</li></ol>
     <div class="rhero__grid">
-      <div><h1 class="h2">Customer <em>reviews</em></h1>
+      <div><h1 class="h2">Customer <em>reviews</em><span class="h1-sub">LowKey Smoke Co. · Lee's Summit, MO</span></h1>
       <p class="rhero__lead">Real reviews from our customers on Google. Thank you for shopping local — tell us how we did.</p>
       <div class="ctas"><a class="btn" href="{esc(reviews.REVIEW_URL)}" target="_blank" rel="noopener">Leave your review <i>↗</i></a><a class="btn-ghost" href="visit.html">Visit the store →</a></div></div>
       <div class="rscore"><span class="rscore__num">{score}</span>{STARS}<span class="mono">{esc(label)}</span></div>
@@ -613,8 +620,35 @@ b.addEventListener('click',function(){{shown+=step;draw();}});draw();}})();
     return n
 
 
+def build_llms(prods):
+    """llms.txt: a plain-text map of the site for AI search engines, rebuilt with the catalog."""
+    B = BASE
+    cats = Counter(p["category"] for p in prods)
+    out = ["# LowKey Smoke Co.", "",
+           "> Specialty smoke shop and vape shop at 602 Rte 291, Lee's Summit, MO 64086 (Valle Vista Shopping Center, 291 Hwy & Chipman Rd). "
+           "Open every day 9 AM–9 PM Central. Phone 816-600-2166. Adults 21+ only, valid photo ID required. In-store shopping only: "
+           "the website is an informational catalog with no online sales, ordering or shipping, and no prices are published.", "",
+           "Serves Lee's Summit, Blue Springs, Independence, Raytown, Greenwood and the greater Kansas City area.", "",
+           "## Store", "",
+           f"- [Home]({B}): overview, featured products and customer reviews",
+           f"- [Visit]({B}visit.html): address, hours, directions and visit FAQ",
+           f"- [Contact]({B}contact.html): phone and social profiles",
+           f"- [About]({B}about.html): story, mission and values",
+           f"- [Reviews]({B}reviews.html): five-star Google reviews from customers", "",
+           "## Catalog", "",
+           f"- [Product catalog]({B}catalog.html): {len(prods)} products spotted in store, filterable by department, category and brand"]
+    out += [f"- [{label}]({B}{d}.html): {sum(p['dept'] == d for p in prods)} products" for d, label in DEPTS.items()]
+    out += ["", "Categories: " + ", ".join(f"{c} ({n})" for c, n in cats.most_common()), "",
+            "## Guides and news", "", f"- [Blog]({B}blog/): smoke shop news, regulation updates and how-to guides"]
+    out += [f"- [{q['title']}]({B}blog/{q['slug']}.html)" for q in sorted(POSTS, key=lambda x: x["date"], reverse=True)[:25]]
+    out += ["", "## Optional", "", f"- [Product sitemap]({B}sitemap-products.xml)", f"- [Blog sitemap]({B}sitemap-blog.xml)",
+            f"- [Blog feed]({B}blog/feed.xml)", ""]
+    open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(out))
+
+
 def main():
     prods = load()
+    POSTS[:] = links.load_posts()
     DIMS.update(images.run(prods, force="--images" in sys.argv))
     by_n = {p["n"]: p for p in prods}
     os.makedirs(OUT, exist_ok=True)
@@ -629,6 +663,7 @@ def main():
     build_depts(prods)
     build_sitemap(prods)
     build_search_data(prods)
+    build_llms(prods)
     nrev = build_reviews()
     print(f'{nrev} reviews · search index written')
     print(f"{len(prods)} product pages · catalog, home, {len(DEPTS)} department pages and sitemap-products.xml updated")

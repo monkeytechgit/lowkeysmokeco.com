@@ -1,5 +1,6 @@
 ---
 title: How Many Vapes Are FDA-Authorized? Why the Number Keeps Changing
+seo_title: How Many Vapes Are FDA-Authorized? | LowKey Smoke Co.
 description: You will see 39, 45 or 48 FDA-authorized vapes depending on the source. Here is how the authorized list works, why counts differ, and how to check a product yourself.
 category: news
 date: 2026-12-06

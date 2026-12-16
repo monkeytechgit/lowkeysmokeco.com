@@ -1,5 +1,6 @@
 ---
 title: Lighter Types Compared: Flint, Electronic, Torch, Arc and Hemp Wick
+seo_title: Lighter Types Compared: Torch, Arc, Flint & More | LowKey
 description: Which lighter is right for you? Flint vs. piezo vs. butane torch vs. rechargeable arc vs. hemp wick — wind resistance, flame, upkeep and best uses.
 category: accessories
 date: 2027-03-15

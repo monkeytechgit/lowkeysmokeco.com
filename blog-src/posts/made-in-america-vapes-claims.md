@@ -1,5 +1,6 @@
 ---
 title: “Made in America” Vapes: What the Label Does and Doesn’t Mean
+seo_title: "Made in America" Vapes: What the Label Means | LowKey
 description: Reuters found a wave of vapes marketed as American-made amid tariffs and enforcement — but many are still tied to Chinese manufacturers. How to read the claim.
 category: news
 date: 2026-12-06

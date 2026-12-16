@@ -1,5 +1,6 @@
 ---
 title: Glass Joint Sizes Explained: 10mm, 14mm, 18mm, Male and Female
+seo_title: Glass Joint Sizes: 10mm, 14mm, 18mm Explained | LowKey
 description: Buying a replacement bowl, downstem or adapter? How to measure your joint, tell male from female, and what to bring so the part fits the first time.
 category: glass
 date: 2027-01-25

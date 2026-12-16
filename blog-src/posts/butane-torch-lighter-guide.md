@@ -1,5 +1,6 @@
 ---
 title: Butane Torch Lighters: Single, Double, Triple Jet and How to Choose
+seo_title: Butane Torch Lighters: How to Choose One | LowKey
 description: How torch lighters work, single vs. multi-jet flames, adjustable flames, butane quality and safety tips for cigars, outdoor use and more.
 category: accessories
 date: 2026-12-14

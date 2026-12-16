@@ -752,3 +752,17 @@ body { font-weight: 400; }
   .hero__ctas { margin-top: 20px; gap: 10px 24px; }
   .hero__meta { margin-top: 16px; }
 }
+
+/* keyword subline inside H1s (visible text, smaller than the display heading) */
+.h1-sub { display: block; margin-top: 14px; font-family: var(--f-body); font-weight: 600; font-size: clamp(15px, 1.5vw, 19px); line-height: 1.35; letter-spacing: 0; text-transform: none; color: var(--soft); }
+.cbrowse__title .h1-sub { margin-top: 8px; font-size: 15px; }
+
+/* FAQ (visit page) */
+.faq__grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 30px 70px; align-items: start; }
+.faq__item { border-bottom: 1px solid var(--line-2); }
+.faq__item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; color: var(--white); font-weight: 600; font-size: 18px; line-height: 1.35; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; color: var(--gold); font-size: 22px; line-height: 1; flex: none; }
+.faq__item[open] summary::after { content: "–"; }
+.faq__item p { padding: 0 0 22px; color: var(--soft); max-width: 640px; }
+@media (max-width: 900px) { .faq__grid { grid-template-columns: minmax(0, 1fr); } .faq__item summary { font-size: 16px; } }

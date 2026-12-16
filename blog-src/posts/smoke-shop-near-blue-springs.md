@@ -1,5 +1,6 @@
 ---
 title: Smoke Shop Near Blue Springs: Shopping at LowKey in Lee’s Summit
+seo_title: Smoke Shop Near Blue Springs, MO | LowKey Smoke Co.
 description: Shopping from Blue Springs? What LowKey Smoke Co. carries, how to plan your trip to 602 Rte 291 in Lee’s Summit, and how to check stock before you drive.
 category: guides
 date: 2026-12-06

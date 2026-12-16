@@ -1,5 +1,6 @@
 ---
 title: Switching From Cigarettes to Vaping: What the FDA Says and What to Ask
+seo_title: Switching From Cigarettes to Vaping: FDA Facts | LowKey
 description: What federal regulators actually say about adult smokers switching to e-cigarettes, why “completely” matters, and practical questions for choosing a first device.
 category: guides
 date: 2027-03-17

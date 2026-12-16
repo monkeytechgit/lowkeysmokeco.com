@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lowkeysmokeco.com/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/catalog.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -72,61 +72,79 @@
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/vape-products.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-vape.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/vape-products.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/glassware.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-glassware.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/glassware.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/smoking-accessories.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-accessories.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/smoking-accessories.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/rolling-essentials.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-rolling.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/rolling-essentials.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/lighters-accessories.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-lighters.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/lighters-accessories.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/other-merchandise.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lowkeysmokeco.com/assets/img/cat-other.jpg</image:loc>
     </image:image>
+      <image:image>
+      <image:loc>https://lowkeysmokeco.com/assets/img/categories/other-merchandise.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/visit.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -135,7 +153,7 @@
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/about.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -162,7 +180,7 @@
   </url>
   <url>
     <loc>https://lowkeysmokeco.com/contact.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>

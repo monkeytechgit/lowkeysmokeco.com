@@ -253,3 +253,10 @@ body.is-filtering { overflow: hidden; }
 /* responsive fixes */
 .cfilters__apply { gap: .35em; justify-content: center; }
 @media (min-width: 601px) and (max-width: 1180px) { .pcards { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 30px 18px; } }
+
+/* product page: links to related blog guides */
+.pdp-guides { margin-top: 34px; max-width: 720px; }
+.pdp-guides ul { list-style: none; margin-top: 12px; display: grid; gap: 16px; }
+.pdp-guides a { color: var(--white); font-weight: 600; font-size: 17px; line-height: 1.35; }
+.pdp-guides a:hover { color: var(--gold); }
+.pdp-guides span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.5; }

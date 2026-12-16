@@ -1,5 +1,6 @@
 ---
 title: Smoke Shop in Lee’s Summit: What to Expect at LowKey Smoke Co.
+seo_title: Smoke Shop in Lee's Summit, MO: What to Expect | LowKey
 description: Where we are, when we are open, what we carry and how to get the most out of a visit to LowKey Smoke Co. at 602 Rte 291 in Lee’s Summit, MO.
 category: guides
 date: 2026-12-06

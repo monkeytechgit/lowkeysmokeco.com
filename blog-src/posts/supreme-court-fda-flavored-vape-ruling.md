@@ -1,5 +1,6 @@
 ---
 title: The Supreme Court Flavored Vape Ruling, Explained for Shoppers
+seo_title: Supreme Court Flavored Vape Ruling, Explained | LowKey
 description: In FDA v. Wages and White Lion (April 2025), the Supreme Court unanimously backed the FDA’s denial of flavored vape applications. Why it still shapes what you find in 2026.
 category: news
 date: 2026-12-06

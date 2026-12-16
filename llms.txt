@@ -1,0 +1,60 @@
+# LowKey Smoke Co.
+
+> Specialty smoke shop and vape shop at 602 Rte 291, Lee's Summit, MO 64086 (Valle Vista Shopping Center, 291 Hwy & Chipman Rd). Open every day 9 AM–9 PM Central. Phone 816-600-2166. Adults 21+ only, valid photo ID required. In-store shopping only: the website is an informational catalog with no online sales, ordering or shipping, and no prices are published.
+
+Serves Lee's Summit, Blue Springs, Independence, Raytown, Greenwood and the greater Kansas City area.
+
+## Store
+
+- [Home](https://lowkeysmokeco.com/): overview, featured products and customer reviews
+- [Visit](https://lowkeysmokeco.com/visit.html): address, hours, directions and visit FAQ
+- [Contact](https://lowkeysmokeco.com/contact.html): phone and social profiles
+- [About](https://lowkeysmokeco.com/about.html): story, mission and values
+- [Reviews](https://lowkeysmokeco.com/reviews.html): five-star Google reviews from customers
+
+## Catalog
+
+- [Product catalog](https://lowkeysmokeco.com/catalog.html): 112 products spotted in store, filterable by department, category and brand
+- [Vape Products](https://lowkeysmokeco.com/vape-products.html): 18 products
+- [Glassware](https://lowkeysmokeco.com/glassware.html): 10 products
+- [Smoking Accessories](https://lowkeysmokeco.com/smoking-accessories.html): 9 products
+- [Rolling Essentials](https://lowkeysmokeco.com/rolling-essentials.html): 19 products
+- [Lighters & Accessories](https://lowkeysmokeco.com/lighters-accessories.html): 5 products
+- [Other Merchandise](https://lowkeysmokeco.com/other-merchandise.html): 51 products
+
+Categories: Kratom & Botanicals (19), Vapes & E-Liquids (12), Novelty & Seasonal (9), CBD & Hemp (8), Cigarillos & Wraps (8), Glass & Water Pipes (7), Edibles & Mushroom Products (6), Grinders & Rolling Accessories (6), Vaporizers & Batteries (6), Cigars (5), Cleaning & Maintenance (5), Lighters & Torches (5), Pet CBD (5), Detox & Synthetic Urine (4), Silicone Pipes (3), Ashtrays & Storage (2), Hookah (2)
+
+## Guides and news
+
+- [Blog](https://lowkeysmokeco.com/blog/): smoke shop news, regulation updates and how-to guides
+- [Bring the Part: How to Match Replacements the First Time](https://lowkeysmokeco.com/blog/bring-the-part-matching-replacements.html)
+- [Butane Torch Lighters: Single, Double, Triple Jet and How to Choose](https://lowkeysmokeco.com/blog/butane-torch-lighter-guide.html)
+- [Pre-Rolled Cones vs. Rolling Papers: Which Should You Buy?](https://lowkeysmokeco.com/blog/cones-vs-rolling-papers.html)
+- [Are Ash Catchers Worth It? How They Work and How to Choose](https://lowkeysmokeco.com/blog/ash-catchers-explained.html)
+- [Coil Resistance Explained: Ohms, Watts and What You’ll Feel](https://lowkeysmokeco.com/blog/coil-resistance-explained.html)
+- [Amanita Gummies Recalled After FDA Finds Them at a Vape Shop](https://lowkeysmokeco.com/blog/amanita-muscaria-gummies-recall.html)
+- [How to Read a Certificate of Analysis (COA) Before You Buy](https://lowkeysmokeco.com/blog/certificate-of-analysis-coa-explained.html)
+- [Counterfeit Disposable Vapes: How to Spot a Fake](https://lowkeysmokeco.com/blog/counterfeit-vapes-how-to-spot.html)
+- [DEA Moves to Schedule 7-OH: What It Means for Kratom Shelves](https://lowkeysmokeco.com/blog/dea-7-oh-schedule-i-order.html)
+- [Delta-8, THC-O and Lab-Made Cannabinoids Lost Hemp Status Nov. 12](https://lowkeysmokeco.com/blog/delta-8-thc-o-synthetic-cannabinoids-banned.html)
+- [$200 Million and “Seize and Destroy”: The Illegal Vape Crackdown](https://lowkeysmokeco.com/blog/fda-200-million-vape-enforcement.html)
+- [How Many Vapes Are FDA-Authorized? Why the Number Keeps Changing](https://lowkeysmokeco.com/blog/fda-authorized-vape-list-explained.html)
+- [FDA Authorizes Its First Fruit-Flavored Vapes — With a Catch](https://lowkeysmokeco.com/blog/fda-fruit-flavored-vape-authorization-glas.html)
+- [The 0.4 mg Federal Hemp THC Cap Starts Dec. 11: Explained](https://lowkeysmokeco.com/blog/federal-hemp-thc-cap-december-11.html)
+- [First Time at a Smoke Shop? What to Know Before You Walk In](https://lowkeysmokeco.com/blog/first-time-smoke-shop-etiquette.html)
+- [Holiday Gift Guide for the 21+ Smoker or Vaper in Your Life](https://lowkeysmokeco.com/blog/holiday-gift-guide-21-plus.html)
+- [FDA Authorizes JUUL2 With Menthol Pods: Why It Matters](https://lowkeysmokeco.com/blog/juul2-fda-authorization-menthol.html)
+- [Kratom Leaf vs. 7-OH: Why Regulators Treat Them Differently](https://lowkeysmokeco.com/blog/kratom-leaf-vs-7oh.html)
+- [Smoke Shop in Lee’s Summit: What to Expect at LowKey Smoke Co.](https://lowkeysmokeco.com/blog/lees-summit-smoke-shop-guide.html)
+- [“Made in America” Vapes: What the Label Does and Doesn’t Mean](https://lowkeysmokeco.com/blog/made-in-america-vapes-claims.html)
+- [Missouri’s AG Is Suing Smoke Shops. A Shopper’s Checklist](https://lowkeysmokeco.com/blog/missouri-hemp-crackdown-shopper-checklist.html)
+- [Missouri’s Hemp THC Ban Is Here: What Changed on Shelves](https://lowkeysmokeco.com/blog/missouri-intoxicating-hemp-ban-hb2641.html)
+- [Dispensary vs. Smoke Shop in Missouri: Who Sells What in 2026](https://lowkeysmokeco.com/blog/missouri-marijuana-vs-hemp-where-to-buy.html)
+- [FDA’s Nicotine Pouch Fast Track: Speed vs. Safety Debate](https://lowkeysmokeco.com/blog/nicotine-pouch-pilot-program.html)
+- [Why You Can’t Easily Buy Vapes Online: The PACT Act Explained](https://lowkeysmokeco.com/blog/pact-act-why-vapes-not-sold-online.html)
+
+## Optional
+
+- [Product sitemap](https://lowkeysmokeco.com/sitemap-products.xml)
+- [Blog sitemap](https://lowkeysmokeco.com/sitemap-blog.xml)
+- [Blog feed](https://lowkeysmokeco.com/blog/feed.xml)

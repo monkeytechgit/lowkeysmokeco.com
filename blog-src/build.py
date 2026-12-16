@@ -45,6 +45,60 @@ BAD_LICENSES = re.compile(r"NC|ND|GFDL|fair use|non-free", re.I)
 
 esc = lambda s: html.escape(s, quote=True)
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "catalog-src"))
+from seo import fit_desc, fit_title  # noqa: E402
+import links  # noqa: E402
+from data import load as load_products  # noqa: E402
+
+PRODUCTS = []  # catalog products, loaded in main() for the "Find it at LowKey" block
+
+
+def _img_size(path):
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            return im.size
+    except Exception:
+        return (480, 480)
+
+
+def shop_block(p):
+    """Products from the catalog that match the post (internal links blog -> product pages)."""
+    picks = links.related_products(p, PRODUCTS)
+    if len(picks) < 2:
+        return ""
+    lis = []
+    for q in picks:
+        base = f"../assets/img/products/{q['slug']}-sm"
+        w, h = _img_size(os.path.join(ROOT, "assets", "img", "products", q["slug"] + "-sm.jpg"))
+        lis.append(f'<li><a href="../products/{q["slug"]}.html"><span class="post-shop__img"><picture><source type="image/webp" srcset="{base}.webp">'
+                   f'<img src="{base}.jpg" width="{w}" height="{h}" alt="{esc(q["name"])}" loading="lazy" decoding="async"></picture></span>'
+                   f'<span class="post-shop__cat">{esc(q["category"])}</span><span class="post-shop__name">{esc(q["name"])}</span></a></li>')
+    return f"""<section class="band band--tight" aria-labelledby="shop-title">
+  <div class="wrap">
+    <h2 class="h2 category-heading" id="shop-title">Find it at <em>LowKey</em></h2>
+    <p class="post-shop__lead">Spotted on our shelves in Lee’s Summit. Ask in store or call {PHONE} to check stock.</p>
+    <ul class="post-shop">{"".join(lis)}</ul>
+  </div>
+</section>
+"""
+
+# search-facing titles and descriptions for the topic listings
+TOPIC_SEO = {
+    "news": ("Smoke Shop & Vape Regulation News | LowKey Smoke Co.",
+             "FDA, DEA and Missouri rules that change what smoke shops can sell — vape enforcement, hemp THC limits, kratom and nicotine news, explained for Lee's Summit shoppers."),
+    "vapes": ("Vape Guides: Disposables, Pods & Batteries | LowKey",
+              "Fix a disposable that won't hit, pick the right pod or 510 battery and travel with a vape — practical guides from LowKey Smoke Co. in Lee's Summit, MO."),
+    "glass": ("Glass Pipe & Water Pipe Guides | LowKey Smoke Co.",
+              "How to choose, size, clean and protect glass pipes, water pipes, ash catchers and percolators — guides from LowKey Smoke Co. in Lee's Summit, MO."),
+    "rolling": ("Rolling Papers, Cones & Wraps Guides | LowKey Smoke Co.",
+                "Papers vs. cones, hemp vs. tobacco wraps, tips, trays and rolling technique — practical guides from LowKey Smoke Co. in Lee's Summit, MO."),
+    "accessories": ("Grinder, Lighter & Accessory Guides | LowKey Smoke Co.",
+                    "Grinders, torch lighters, storage, cleaning supplies and humidor basics — how to pick and care for them, from LowKey Smoke Co. in Lee's Summit, MO."),
+    "guides": ("Smoke Shop Guides for Lee's Summit & KC | LowKey",
+               "Etiquette, ID rules, what to ask before you buy and how to check stock — shopping guides for smoke shops in Lee's Summit and the Kansas City area."),
+}
+
 
 # ----------------------------------------------------------------- parsing
 def parse_post(path):
@@ -295,8 +349,8 @@ def head(title, desc, canonical, image, image_alt, jsonld, og_type="website", ex
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/styles.css?v=6">
-<link rel="stylesheet" href="../css/blog.css?v=3">
+<link rel="stylesheet" href="../css/styles.css?v=7">
+<link rel="stylesheet" href="../css/blog.css?v=4">
 <script type="application/ld+json">
 {json.dumps(jsonld, indent=2, ensure_ascii=False)}
 </script>
@@ -361,7 +415,7 @@ FOOT = f"""</main>
 </footer>
 <script src="../js/smoke.js" defer></script>
 <script src="../js/main.js?v=5" defer></script>
-<script src="../js/search.js?v=2" defer></script>
+<script src="../js/search.js?v=3" defer></script>
 </body>
 </html>
 """
@@ -521,7 +575,7 @@ def build_post(p, related):
     extra = (f'<meta property="article:published_time" content="{p["date"]}T09:00:00-06:00">\n'
              f'<meta property="article:section" content="{esc(cat_name)}">\n' +
              "".join(f'<meta property="article:tag" content="{esc(k)}">\n' for k in keywords[:6]))
-    h = head(p["title"] + " | LowKey Smoke Co.", p["description"], url, img_url, (p.get("image_alt") or p["title"]) if p.get("img") else STORE_PHOTO[p["category"]][3],
+    h = head(fit_title(p.get("seo_title"), p["title"] + " | LowKey Smoke Co.", p["title"] + " | LowKey", p["title"]), fit_desc(p["description"]), url, img_url, (p.get("image_alt") or p["title"]) if p.get("img") else STORE_PHOTO[p["category"]][3],
              {"@context": "https://schema.org", "@graph": graph}, "article", extra)
     toc_html = ""
     if len(toc) >= 3:
@@ -579,7 +633,7 @@ def build_post(p, related):
 </div>
 </article>
 {cta_end(p)}
-<section class="band band--tight" aria-labelledby="related-title">
+{shop_block(p)}<section class="band band--tight" aria-labelledby="related-title">
   <div class="wrap">
     <h2 class="h2 category-heading" id="related-title">Keep <em>reading</em></h2>
     <div class="post-cards">{rel_html}</div>
@@ -602,8 +656,8 @@ def chips(active):
 def build_listing(posts, cat=None):
     if cat:
         name, desc = CATS[cat]
-        fname, title = f"topic-{cat}.html", f"{name} | LowKey Smoke Co. Blog"
-        h1 = f"{esc(name)}"
+        fname, title = f"topic-{cat}.html", TOPIC_SEO[cat][0]
+        h1 = f"{esc(name)}<span class=\"h1-sub\">{esc(TOPIC_SEO[cat][0].split(' | ')[0])}</span>"
         lead = desc
     else:
         fname, title = "index.html", "Smoke Shop News, Vape & Glass Guides | LowKey Smoke Co. Blog"
@@ -623,7 +677,7 @@ def build_listing(posts, cat=None):
                  {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
                  {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"}] +
                  ([{"@type": "ListItem", "position": 3, "name": CATS[cat][0], "item": url}] if cat else [])}]
-    h = head(title, lead[:158], url, img_url, "LowKey Smoke Co. blog", {"@context": "https://schema.org", "@graph": graph})
+    h = head(title, fit_desc(TOPIC_SEO[cat][1] if cat else lead), url, img_url, "LowKey Smoke Co. blog", {"@context": "https://schema.org", "@graph": graph})
     featured = ""
     rest = lst
     if not cat and lst:
@@ -747,6 +801,7 @@ def main():
     show_all = "--all" in args
     allp = [parse_post(os.path.join(POSTS_DIR, f)) for f in sorted(os.listdir(POSTS_DIR)) if f.endswith(".md")]
     posts = [p for p in allp if show_all or p["date_obj"] <= today]
+    PRODUCTS[:] = load_products()
     posts.sort(key=lambda p: (p["date_obj"], p.get("order", "0")), reverse=True)
     print(f"{len(posts)} of {len(allp)} posts published as of {today}{' (preview: all)' if show_all else ''}")
     fetch_images(allp if "--fetch-all" in args else posts, refresh="--refresh-images" in args)

@@ -155,8 +155,12 @@ def sentences(s):
     return [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", s) if x]
 
 
+# prices are never published: drop any sentence, bullet or clause that quotes one
+PRICE = re.compile(r"\$\s?\d|\bpre-?priced\b|\bprice[ds]?\b|\bpricing\b|\bMSRP\b|\bprice tag\b", re.I)
+
+
 def clean_desc(s):
-    keep = [clean(x) for x in sentences(s) if not DROP.search(x)]
+    keep = [clean(x) for x in sentences(s) if not DROP.search(x) and not PRICE.search(x)]
     return " ".join(k for k in keep if k)
 
 
@@ -175,7 +179,7 @@ def split_top(s, sep=";"):
 def prune_parens(item):
     """Inside (...) drop '; '-separated clauses that only document legibility/research."""
     def fix(m):
-        keep = [c for c in m.group(1).split("; ") if not DROP.search(c)]
+        keep = [c for c in m.group(1).split("; ") if not DROP.search(c) and not PRICE.search(c)]
         return f"({'; '.join(keep)})" if keep else ""
     return re.sub(r"\(([^()]*)\)", fix, item).strip()
 
@@ -184,6 +188,8 @@ def clean_chars(s):
     out = []
     for item in split_top(s):
         item = prune_parens(item)
+        if PRICE.search(item):
+            continue
         head, _, tail = item.partition(" — ")
         if tail and re.search(r"legib|claim|photo|verif|confirm", tail, re.I):
             item = head
@@ -206,11 +212,6 @@ def short_size(s):
     s = re.sub(r"\s*\([^)]*\)", "", s)
     s = re.sub(r"\bas printed(?: in (?:the )?photo)?\b", "", s)
     return s.strip(" ;,")
-
-
-def price_of(s):
-    m = re.search(r"\$\s?(\d+(?:\.\d\d)?)", s)
-    return m.group(1) if m else ""
 
 
 def domain(url):
@@ -240,7 +241,7 @@ def load():
             "variant": var, "category": cat, "cat_slug": slugify(cat),
             "dept": CAT_DEPT[cat], "dept_name": DEPTS[CAT_DEPT[cat]],
             "desc": clean_desc(r["Description"]), "chars": clean_chars(r["Characteristics"]),
-            "size": short_size(r["Size/Count"]), "price": price_of(r["Price Seen in Photo"]),
+            "size": short_size(r["Size/Count"]), "price": "",
             "verified": r["Verified"].strip().lower() == "yes",
             "image_type": r["Image Type"].strip(), "image_src": img,
             "image_url": r["Image URL"].strip(), "source_url": r["Source Page URL"].strip(),

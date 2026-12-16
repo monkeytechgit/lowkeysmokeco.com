@@ -61,6 +61,28 @@ To add a product:
 1. Add a row to the CSV, with its photo filename in *Local Image File*, then rebuild.
 2. Short names, brands and variants for messy rows are overridden in `catalog-src/data.py` (`NAME`, `BRAND`, `VARIANT`). The category-to-department mapping is in `CAT_DEPT`.
 
-Filters (search, department, category, brand, verified details, price listed, sort) run in `js/catalog.js`. They are saved in the URL, so links like `catalog.html?cat=cigars#browse` or `catalog.html?brand=raw` work.
+Filters (search, department, category, brand, verified details, sort) run in `js/catalog.js`. They are saved in the URL, so links like `catalog.html?cat=cigars#browse` or `catalog.html?brand=raw` work.
 
 The original photos in `assets/img/product-images/` are only the source for the build. The site uses `assets/img/products/`.
+
+**No prices are published.** `catalog-src/data.py` ignores the CSV price column and drops any description sentence or bullet that quotes a price (`PRICE` regex). Product pages say "Price in store" instead.
+
+## Build order and SEO
+
+Run the blog first, then the catalog. Product pages link to published guides, and the catalog build reads which posts are live:
+
+```
+python3 blog-src/build.py && python3 catalog-src/build.py
+```
+
+Run both every Monday, Wednesday and Friday so new posts go live and get linked.
+
+- `catalog-src/seo.py`: `fit_title()` and `fit_desc()` keep every `<title>` within 60 characters and every description within about 155.
+  - A blog post whose headline is too long gets a `seo_title:` line in its front matter.
+- `catalog-src/links.py`: internal links between the blog and the catalog.
+  - Blog posts end with a "Find it at LowKey" product block.
+  - Product pages list "Guides & how-tos".
+  - Matching uses a fixed product vocabulary (`VOCAB`).
+- `llms.txt`: a plain-text site map for AI search engines, rebuilt by the catalog build.
+- `visit.html`: has a visible FAQ with `FAQPage` markup. Edit both together.
+- `sitemap.xml`: maintained by hand. Update `<lastmod>` when a main page changes.

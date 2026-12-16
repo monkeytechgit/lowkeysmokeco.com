@@ -254,7 +254,7 @@
     if (!loading) {
       loading = [];
       var s = document.createElement('script');
-      s.src = BASE + 'js/search-data.js?v=1';
+      s.src = BASE + 'js/search-data.js?v=2';
       s.onload = function () { loading.forEach(function (f) { f(); }); };
       s.onerror = function () { loading.forEach(function (f) { f(true); }); };
       document.head.appendChild(s);
@@ -308,7 +308,7 @@
     var ix = index(window.LK_SEARCH);
     return '<a class="sp__prod" role="option" href="' + url(p.url) + '"><span class="sp__thumb"><img src="' + url(p.img) + '" alt="" loading="lazy" width="56" height="56"></span>' +
       '<span class="sp__pinfo"><span class="sp__pname">' + esc(p.name) + '</span><span class="sp__pmeta">' + esc([p.brand, ix.catName[p.cat]].filter(Boolean).join(' · ')) + '</span></span>' +
-      (p.price ? '<span class="sp__price">$' + esc(p.price) + '</span>' : '') + '</a>';
+      '</a>';
   }
 
   var POPULAR = ['Disposable vape', 'E-liquid', 'Water pipe', 'Rolling papers', 'Wraps', 'Cigars', 'Lighter', 'Grinder', '510 battery', 'Kratom', 'CBD', 'Mushroom gummies', 'Cleaning', 'Hookah charcoal', 'Dog treats'];

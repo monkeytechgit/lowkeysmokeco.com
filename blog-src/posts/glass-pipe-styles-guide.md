@@ -1,5 +1,6 @@
 ---
 title: Glass Pipe Styles: Spoon, Chillum, Sherlock, Steamroller and More
+seo_title: Glass Pipe Styles: Spoon, Chillum, Sherlock & More
 description: A visual-free, plain-English guide to the most common glass hand pipe styles — how each one feels, who it suits and what to look for in the case.
 category: glass
 date: 2027-02-05

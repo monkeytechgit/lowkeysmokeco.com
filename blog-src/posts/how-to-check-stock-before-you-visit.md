@@ -1,5 +1,6 @@
 ---
 title: How to Check Stock Before You Visit (and Avoid a Wasted Trip)
+seo_title: How to Check Smoke Shop Stock Before You Visit | LowKey
 description: Selection changes weekly. How to ask about availability by phone or message, what details to give, and why our website is a catalog — not live inventory.
 category: guides
 date: 2026-12-28

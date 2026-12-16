@@ -1,5 +1,6 @@
 ---
 title: Zyn Gets an FDA “Lower Risk” Claim: What the Order Really Says
+seo_title: Zyn's FDA "Lower Risk" Claim, Explained | LowKey
 description: In June 2026 the FDA let 20 Zyn nicotine pouches carry a modified-risk claim versus cigarettes — a first for pouches. Here is what the claim allows, what it does not, and why critics object.
 category: news
 date: 2026-12-06

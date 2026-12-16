@@ -1,5 +1,6 @@
 ---
 title: How Long Does a Disposable Vape Really Last? Puff Counts Decoded
+seo_title: How Long Does a Disposable Vape Last? | LowKey
 description: “25,000 puffs” is a lab number, not a promise. What determines how long a disposable lasts, how to estimate it from e-liquid volume, and how to make it last longer.
 category: vapes
 date: 2027-02-15

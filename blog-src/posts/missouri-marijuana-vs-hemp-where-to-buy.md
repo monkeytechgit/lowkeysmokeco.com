@@ -1,5 +1,6 @@
 ---
 title: Dispensary vs. Smoke Shop in Missouri: Who Sells What in 2026
+seo_title: Dispensary vs. Smoke Shop in Missouri (2026) | LowKey
 description: Missouri legalized adult-use marijuana in 2022 and banned intoxicating hemp outside dispensaries in 2026. Here is a clear map of what you buy where — and what stays at the smoke shop.
 category: news
 date: 2026-12-06

@@ -1,5 +1,6 @@
 ---
 title: Defective Vape or Broken Glass? What to Ask Before and After You Buy
+seo_title: Defective Vape or Broken Glass? What to Ask | LowKey
 description: Return and exchange policies vary by store and product. What to ask at purchase, what to keep, and how manufacturer warranties usually work for devices.
 category: guides
 date: 2027-02-01
